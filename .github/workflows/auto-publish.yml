@@ -1,0 +1,42 @@
+# 自動制作の PR を確認なしで main にマージして公開する。
+# 条件：同じリポジトリの claude/ ブランチ／「自動公開」ラベル付き／変更が sites/ と DESIGN_LOG.md だけ。
+# 止めたいときはこのファイルを消す。
+name: 自動公開
+
+on:
+  pull_request:
+    types: [opened, reopened, labeled, synchronize, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: auto-publish-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  merge:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'claude/') &&
+      github.event.pull_request.draft == false &&
+      contains(github.event.pull_request.labels.*.name, '自動公開')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PR: ${{ github.event.pull_request.number }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: 変更が sites/ と DESIGN_LOG.md だけか確認
+        run: |
+          outside=$(gh api "repos/$REPO/pulls/$PR/files?per_page=100" --jq '.[].filename' | grep -v -e '^sites/' -e '^DESIGN_LOG\.md$' || true)
+          if [ -n "$outside" ]; then
+            echo "対象外の変更があるので自動マージしません:"; echo "$outside"; exit 1
+          fi
+      - name: squash でマージ
+        run: gh pr merge "$PR" --repo "$REPO" --squash --delete-branch
+      # GITHUB_TOKEN でのマージは push のワークフローを起こさないので、公開を直接呼ぶ
+      - name: Pages の公開を動かす
+        run: gh workflow run pages.yml --repo "$REPO" --ref main
