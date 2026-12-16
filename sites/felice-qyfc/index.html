@@ -64,7 +64,6 @@ a{color:inherit}
 .hero__photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;filter:blur(14px) saturate(.7);transform:scale(1.08);animation:clear 1.8s .5s ease-out forwards}
 @keyframes clear{to{filter:none;transform:none}}
 .hero__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(51,36,28,0) 15%,rgba(51,36,28,.55) 50%,rgba(51,36,28,.88) 100%)}
-@media (max-width:859px){.hero__photo img{object-position:70% 100%}.hero__photo::after{background:linear-gradient(180deg,rgba(51,36,28,.45) 0%,rgba(51,36,28,.7) 40%,rgba(51,36,28,.92) 100%)!important}}
 .hero__copy{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 20px 28px;color:#fff}
 .hero__copy h1{font-weight:900;font-size:clamp(30px,8.4vw,64px);line-height:1.25;letter-spacing:.04em;opacity:0;animation:rise .9s 1.4s ease-out forwards;transform:translateY(20px)}
 .hero__copy h1 .x{color:var(--orange);font-family:var(--slab);font-weight:400;padding:0 .12em}
@@ -198,6 +197,19 @@ footer .demo{margin-top:18px;font-size:11px;color:#bfae9f}
   .rv{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+@media (max-width:859px){
+  .hero{min-height:auto}
+  .sign{padding:58px 20px 18px}
+  .sign__logo{width:52px}
+  .sign__name{font-size:clamp(56px,17vw,90px)}
+  .hero__photo{flex:none;min-height:0;aspect-ratio:4/3}
+  .hero__photo img{object-position:center 85%}
+  .hero__photo::after{display:none}
+  .hero__copy{position:static;padding:24px 20px 30px;background:var(--cocoa)}
+  .hero__copy h1{font-size:clamp(28px,8vw,36px)}
+  .chips li:nth-child(n+4){display:none}
+  .hero__cta{display:none}
+}
 </style>
 </head>
 <body>
@@ -223,7 +235,8 @@ footer .demo{margin-top:18px;font-size:11px;color:#bfae9f}
     </div>
     <div class="hero__photo">
       <img src="images/exterior.webp" alt="オレンジの看板が目印の FELICE の外観" width="1280" height="960">
-      <div class="hero__copy">
+    </div>
+    <div class="hero__copy">
         <h1>外見美<span class="x">×</span>内面美の<br>トータルサロン。</h1>
         <p class="lead">広島県福山市東深津町｜脱毛・フェイシャル・眉毛WAX・ヘッドスパ</p>
         <ul class="chips" aria-label="お店の特長">
@@ -237,7 +250,6 @@ footer .demo{margin-top:18px;font-size:11px;color:#bfae9f}
           <a class="btn btn--fill" href="https://beauty.hotpepper.jp/kr/slnH000560655/" target="_blank" rel="noopener">ネットで予約する</a>
           <a class="btn btn--white" href="https://line.me/R/ti/p/@050ptadg" target="_blank" rel="noopener">LINEで相談する</a>
         </div>
-      </div>
     </div>
   </section>
 
@@ -310,7 +322,6 @@ footer .demo{margin-top:18px;font-size:11px;color:#bfae9f}
             <figcaption>眉毛WAXの施術例（上：before／下：after）。仕上がりには個人差があります。</figcaption>
           </figure>
         </div>
-      </div>
     </div>
   </section>
 
