@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>My Nail Salon｜名古屋・新栄町駅徒歩3分 23時まで営業のネイルサロン</title>
+<meta name="description" content="名古屋市東区東桜、新栄町駅1番出口から徒歩3分の My Nail Salon（マイネイルサロン）。10時〜23時・定休日なしで、お仕事前後にも通えるネイルサロン。長さ出し、つけ放題、持ち込みデザイン、フットネイルも。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&family=Zen+Old+Mincho:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16121b;
+  --plum:#251d2b;
+  --satin:#f6f0ea;
+  --gold:#d2b07c;
+  --gold-deep:#8a6a3c;
+  --blush:#ebc9c6;
+  --text:#2a2230;
+  --muted:#6c6070;
+  --serif:"Cormorant Garamond",serif;
+  --script:"Pinyon Script",cursive;
+  --jp:"Zen Old Mincho",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--jp);color:var(--text);background:var(--satin);line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--ink);padding:.6em 1em;z-index:100}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;transition:background .3s}
+.hdr.is-solid{background:rgba(22,18,27,.92);backdrop-filter:blur(6px)}
+.hdr__logo{width:96px;opacity:0;transition:opacity .3s}
+.hdr.is-solid .hdr__logo{opacity:.95}
+.hdr__nav{display:none}
+.hdr__nav a{color:#efe6dc;text-decoration:none;font-family:var(--serif);letter-spacing:.18em;font-size:15px}
+
+/* buttons: ネイルチップの形（先が丸い縦長）を横に */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.7em;padding:1em 2em;border-radius:999px 999px 999px 999px / 999px 999px 999px 999px;font-weight:700;font-size:15px;letter-spacing:.1em;text-decoration:none;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:120%}
+.btn:hover{transform:translateY(-2px)}
+.btn i{display:inline-block;width:8px;height:8px;background:currentColor;transform:rotate(45deg)}
+.btn--gold{background:linear-gradient(135deg,#e6cc9f,#c49a5c);color:var(--ink);box-shadow:0 8px 24px rgba(210,176,124,.28)}
+.btn--ghost{border:1px solid rgba(239,230,220,.7);color:#f6efe7}
+.btn--dark{background:var(--ink);color:#f6efe7}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:radial-gradient(120% 80% at 50% 100%,#3a2c3c 0%,var(--plum) 45%,var(--ink) 100%);color:#f6efe7;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;padding:56px 20px 250px}
+@media (max-width:859px){.fan{bottom:66px!important;height:180px!important}.tip{bottom:-25%!important}}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 20% 30%,rgba(255,255,255,.7),transparent),radial-gradient(1px 1px at 70% 20%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 85% 55%,rgba(210,176,124,.8),transparent),radial-gradient(1px 1px at 35% 70%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 55% 12%,rgba(210,176,124,.7),transparent);animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.4}to{opacity:1}}
+.hero__logo{width:min(54vw,250px);margin-bottom:10px;opacity:0;animation:fadeup 1.2s .2s ease-out forwards;position:relative}
+.hero__kicker{font-family:var(--serif);letter-spacing:.24em;font-size:12px;color:var(--gold);opacity:0;animation:fadeup 1s .6s ease-out forwards}
+.hero h1{font-weight:600;font-size:clamp(28px,7.6vw,56px);line-height:1.45;letter-spacing:.06em;margin:10px 0 6px;position:relative}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln span{display:inline-block;transform:translateY(110%);animation:lineup 1s ease-out forwards}
+.hero h1 em{font-style:normal;color:var(--gold)}
+@keyframes lineup{to{transform:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero__place{font-size:clamp(14px,3.6vw,17px);color:#e2d7cc;opacity:0;animation:fadeup 1s 1.3s ease-out forwards;position:relative}
+.hero__chips{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;margin:14px 0 18px;opacity:0;animation:fadeup 1s 1.5s ease-out forwards;position:relative}
+.hero__chips li{font-size:13px;border:1px solid rgba(210,176,124,.6);color:#f3e6d2;padding:.15em .9em;border-radius:999px}
+.hero__cta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;opacity:0;animation:fadeup 1s 1.7s ease-out forwards;position:relative;z-index:3}
+/* 扇形に並ぶネイルチップ写真 */
+.fan{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,760px);height:clamp(150px,30svh,300px);pointer-events:none}
+.tip{position:absolute;bottom:-40%;left:50%;width:clamp(70px,15vw,130px);aspect-ratio:1/2.1;border-radius:50% 50% 46% 46% / 34% 34% 20% 20%;overflow:hidden;transform-origin:50% 140%;box-shadow:0 0 0 2px rgba(210,176,124,.6),0 18px 40px rgba(0,0,0,.45);transform:translateX(-50%) translateY(60%) rotate(0deg);opacity:0;animation:fan 1.3s cubic-bezier(.2,.8,.2,1) forwards}
+.tip img{width:100%;height:100%;object-fit:cover}
+.tip::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.35) 0%,rgba(255,255,255,0) 35%)}
+.tip:nth-child(1){--r:-36deg;animation-delay:.9s}
+.tip:nth-child(2){--r:-18deg;animation-delay:1s}
+.tip:nth-child(3){--r:0deg;animation-delay:1.1s;z-index:2}
+.tip:nth-child(4){--r:18deg;animation-delay:1.2s}
+.tip:nth-child(5){--r:36deg;animation-delay:1.3s}
+@keyframes fan{to{opacity:1;transform:translateX(-50%) translateY(0) rotate(var(--r))}}
+
+/* section titles: script + gold rule + ◆ */
+.sec{padding:96px 20px}
+.wrap{max-width:1100px;margin:0 auto}
+.ttl{text-align:center;margin-bottom:44px}
+.ttl .sc{display:block;font-family:var(--script);font-size:clamp(40px,10vw,64px);line-height:1;color:var(--gold-deep)}
+.ttl h2{font-size:clamp(22px,5.6vw,32px);font-weight:700;letter-spacing:.1em;margin-top:6px}
+.ttl .dia{display:block;position:relative;width:140px;height:1px;background:var(--gold);margin:18px auto 0}
+.ttl .dia::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;background:var(--gold);transform:translate(-50%,-50%) rotate(45deg);box-shadow:0 0 0 5px var(--satin)}
+.dark .ttl .dia::after,.hours .ttl .dia::after{box-shadow:0 0 0 5px var(--ink)}
+.dark{background:var(--ink);color:#efe6dc}
+.dark .ttl .sc{color:var(--gold)}
+
+/* hours ribbon */
+.hours{background:var(--ink);color:#efe6dc}
+.ribbon{position:relative;margin:0 auto;max-width:900px}
+.ribbon__bar{position:relative;height:56px;border-radius:999px;background:linear-gradient(90deg,#f3dcc0 0%,#e9c7c5 45%,#5a4566 80%,#2d2236 100%);box-shadow:inset 0 0 0 1px rgba(210,176,124,.5)}
+.ribbon__bar span{position:absolute;top:50%;transform:translateY(-50%);font-family:var(--serif);font-weight:600;font-size:20px;color:var(--ink)}
+.ribbon__bar span:first-child{left:20px}
+.ribbon__bar span:last-child{right:20px;color:#f6efe7}
+.ribbon__marks{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.ribbon__marks li{text-align:center;font-size:14px;color:#d8ccbf}
+.ribbon__marks b{display:block;font-family:var(--serif);font-size:26px;color:var(--gold);font-weight:600;line-height:1.2}
+.hours__lead{text-align:center;max-width:34em;margin:30px auto 0;font-size:clamp(15px,3.8vw,17px)}
+
+/* gallery marquee */
+.gal{overflow:hidden;padding:8px 0 4px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.gal__track{display:flex;gap:16px;width:max-content;animation:marquee 60s linear infinite}
+.gal:hover .gal__track{animation-play-state:paused}
+.gal__track figure{width:clamp(170px,40vw,260px);flex:none}
+.gal__track img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 18px 18px / 46% 46% 18px 18px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.gal__note{text-align:center;font-size:13px;color:var(--muted);margin-top:18px}
+
+/* points */
+.points{list-style:none;display:grid;gap:18px;counter-reset:p}
+.points li{position:relative;background:#fff;padding:26px 22px 22px 74px;border-radius:2px;box-shadow:0 1px 0 rgba(42,34,48,.06)}
+.points li::before{counter-increment:p;content:"0" counter(p);position:absolute;left:20px;top:20px;font-family:var(--serif);font-style:italic;font-size:34px;color:var(--gold-deep);line-height:1}
+.points h3{font-size:18px;letter-spacing:.06em;margin-bottom:4px}
+.points p{font-size:14.5px;color:var(--muted)}
+.points-wrap{display:grid;gap:28px}
+.points-photo{border-radius:999px 999px 0 0 / 50% 50% 0 0;overflow:hidden;aspect-ratio:4/5;max-width:420px;margin:0 auto;width:100%}
+.points-photo img{width:100%;height:100%;object-fit:cover}
+
+/* menu: 値札タグ */
+.tags{list-style:none;display:grid;gap:18px}
+.tagc{position:relative;background:var(--satin);color:var(--text);padding:22px 22px 20px 56px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.tagc::before{content:"";position:absolute;left:20px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px var(--gold)}
+.tagc .cat{font-family:var(--serif);letter-spacing:.2em;font-size:12.5px;color:var(--gold-deep);font-weight:600}
+.tagc h3{font-size:17px;line-height:1.5;margin:2px 0 6px}
+.tagc .yen{font-family:var(--serif);font-size:30px;font-weight:600;line-height:1;color:var(--ink)}
+.tagc .yen small{font-family:var(--jp);font-size:13px;margin-left:6px;color:var(--muted)}
+.tagc.is-pick{background:linear-gradient(135deg,#f3e2c4,#e8cfa4)}
+.tagc .badge{position:absolute;right:26px;top:16px;font-size:11.5px;background:var(--ink);color:var(--gold);padding:.1em .7em;border-radius:999px}
+.menu-note{font-size:13px;color:#bdb0a3;margin-top:20px;text-align:center}
+
+/* access */
+.access-grid{display:grid;gap:28px}
+.route{list-style:none;counter-reset:r;display:grid;gap:0}
+.route li{position:relative;padding:0 0 22px 46px}
+.route li::before{counter-increment:r;content:counter(r);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--gold);font-family:var(--serif);font-weight:600;display:grid;place-items:center;font-size:16px}
+.route li:not(:last-child)::after{content:"";position:absolute;left:14.5px;top:32px;bottom:2px;width:1px;background:var(--gold)}
+.info{width:100%;border-collapse:collapse}
+.info th,.info td{padding:13px 4px;border-bottom:1px solid rgba(42,34,48,.15);text-align:left;vertical-align:top;font-size:15px}
+.info th{width:6.5em;color:var(--gold-deep);font-weight:700;white-space:nowrap}
+.mapbox{aspect-ratio:4/3;background:var(--plum);display:grid;place-items:center;color:#d8ccbf;font-size:14px;text-align:center;border-radius:999px 999px 8px 8px / 40% 40% 8px 8px}
+.mapbox i{display:block;width:12px;height:12px;background:var(--gold);transform:rotate(45deg);margin:0 auto 10px;box-shadow:0 0 0 8px rgba(210,176,124,.2)}
+
+/* final */
+.final{background:radial-gradient(100% 120% at 50% 0%,#3a2c3c,var(--ink));color:#f6efe7;text-align:center;padding:90px 20px}
+.final .sc{font-family:var(--script);font-size:clamp(46px,12vw,84px);color:var(--gold);line-height:1}
+.final h2{font-size:clamp(22px,6vw,36px);font-weight:600;letter-spacing:.08em;margin:6px 0 10px}
+.final p{color:#d8ccbf;margin-bottom:26px}
+.final .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+
+footer{background:var(--ink);color:#bdb0a3;text-align:center;padding:30px 20px 100px;font-size:13px;border-top:1px solid rgba(210,176,124,.25)}
+footer img{width:120px;margin:0 auto 10px;opacity:.85}
+footer .demo{margin-top:16px;font-size:11px;color:#8d8191}
+
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:grid;grid-template-columns:1.3fr 1fr;gap:8px}
+.mbar a{display:flex;justify-content:center;align-items:center;padding:13px 6px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.mbar a:first-child{background:linear-gradient(135deg,#e6cc9f,#c49a5c);color:var(--ink)}
+.mbar a:last-child{background:var(--ink);color:#f6efe7;border:1px solid rgba(210,176,124,.6)}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.is-in{opacity:1;transform:none}
+
+@media (min-width:860px){
+  .hdr{padding:16px 40px}
+  .hdr__logo{width:120px}
+  .hdr__nav{display:flex;gap:30px;align-items:center}
+  .hero{padding-top:96px;padding-bottom:clamp(150px,30svh,300px)}
+  .hero__logo{width:280px}
+  .sec{padding:130px 40px}
+  .points-wrap{grid-template-columns:1fr 1.2fr;align-items:center;gap:60px}
+  .tags{grid-template-columns:1fr 1fr;gap:22px}
+  .access-grid{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .mbar{display:none}
+  footer{padding-bottom:36px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero__logo,.hero__kicker,.hero__place,.hero__chips,.hero__cta{opacity:1}
+  .hero h1 .ln span{transform:none}
+  .tip{opacity:1;transform:translateX(-50%) rotate(var(--r))}
+  .gal{overflow-x:auto}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="hdr" id="hdr">
+  <a href="#top"><img class="hdr__logo" src="images/logo-white.webp" alt="My Nail Salon" width="955" height="569"></a>
+  <nav class="hdr__nav" aria-label="メインメニュー">
+    <a href="#hours">Hours</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#menu">Menu</a>
+    <a href="#access">Access</a>
+    <a class="btn btn--gold" href="#" style="padding:.6em 1.4em;font-size:13px;font-family:var(--jp);letter-spacing:.1em">予約する</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <img class="hero__logo" src="images/logo-white.webp" alt="My Nail Salon（マイネイルサロン）" width="955" height="569">
+    <p class="hero__kicker">NAIL SALON ・ SHINSAKAE NAGOYA</p>
+    <h1 id="hero-h"><span class="ln"><span style="animation-delay:.9s">夜<em>23時</em>まで、</span></span><span class="ln"><span style="animation-delay:1.05s">指先に自分らしさを。</span></span></h1>
+    <p class="hero__place">名古屋市東区東桜｜新栄町駅1番出口から徒歩3分</p>
+    <ul class="hero__chips" aria-label="お店の特長">
+      <li>10:00〜23:00</li>
+      <li>定休日なし</li>
+      <li>長さ出し・つけ放題</li>
+      <li>持ち込みデザイン歓迎</li>
+    </ul>
+    <div class="hero__cta">
+      <a class="btn btn--gold" href="#"><i aria-hidden="true"></i>空きを見て予約する</a>
+      <a class="btn btn--ghost" href="#">090-2646-8386</a>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <div class="tip"><img src="images/nail-07.webp" alt=""></div>
+      <div class="tip"><img src="images/nail-05.webp" alt=""></div>
+      <div class="tip"><img src="images/nail-12.webp" alt=""></div>
+      <div class="tip"><img src="images/nail-13.webp" alt=""></div>
+      <div class="tip"><img src="images/nail-02.webp" alt=""></div>
+    </div>
+  </section>
+
+  <section class="sec hours" id="hours" aria-labelledby="hours-h">
+    <div class="wrap">
+      <div class="ttl rv"><span class="sc" aria-hidden="true">Before &amp; After Work</span><h2 id="hours-h">お仕事前後に、行けるサロン</h2><span class="dia" aria-hidden="true"></span></div>
+      <div class="ribbon rv">
+        <div class="ribbon__bar" role="img" aria-label="営業時間 10時から23時"><span>10:00</span><span>23:00</span></div>
+        <ul class="ribbon__marks">
+          <li><b>Morning</b>出勤前やお休みの日に</li>
+          <li><b>Daytime</b>お買い物のついでに</li>
+          <li><b>Night</b>仕事帰りにふらっと</li>
+        </ul>
+      </div>
+      <p class="hours__lead rv">新栄町駅から徒歩3分。夜20時以降も受付OK、当日のご予約もお気軽に。学生さんから大人の女性まで、忙しい毎日のすき間に。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="gallery" aria-labelledby="gal-h" style="padding-left:0;padding-right:0">
+    <div class="ttl rv" style="padding:0 20px"><span class="sc" aria-hidden="true">Gallery</span><h2 id="gal-h">シンプルから、華やかまで</h2><span class="dia" aria-hidden="true"></span></div>
+    <div class="gal" aria-label="ネイルデザインの写真">
+      <div class="gal__track">
+        <figure><img src="images/nail-01.webp" alt="べっ甲柄とゴールドの長さ出しネイル" width="750" height="562" loading="lazy"></figure>
+        <figure><img src="images/nail-04.webp" alt="白いグラデーションに大きなストーンのネイル" width="1280" height="961" loading="lazy"></figure>
+        <figure><img src="images/nail-06.webp" alt="シルバーと白い花のパーツを乗せたロングネイル" width="1199" height="899" loading="lazy"></figure>
+        <figure><img src="images/nail-08.webp" alt="ラメが光るピンクのショートネイル" width="1280" height="960" loading="lazy"></figure>
+        <figure><img src="images/nail-09.webp" alt="細いラインの白フレンチネイル" width="1280" height="960" loading="lazy"></figure>
+        <figure><img src="images/nail-10.webp" alt="白フレンチにストーンをあしらったネイル" width="1280" height="960" loading="lazy"></figure>
+        <figure><img src="images/nail-11.webp" alt="ストーンを並べた華やかなロングネイル" width="1280" height="960" loading="lazy"></figure>
+        <figure><img src="images/nail-14.webp" alt="ミルキーホワイトのグラデーションネイル" width="1280" height="960" loading="lazy"></figure>
+        <figure><img src="images/nail-15.webp" alt="シルバーのパーツを重ねたロングネイル" width="1280" height="960" loading="lazy"></figure>
+        <figure><img src="images/nail-16.webp" alt="水色とシルバーのパーツのネイル" width="1280" height="1168" loading="lazy"></figure>
+        <figure><img src="images/foot-01.webp" alt="ボルドーのフットネイル" width="1280" height="960" loading="lazy"></figure>
+        <figure><img src="images/foot-02.webp" alt="チェック柄と小花のフットネイル" width="1280" height="960" loading="lazy"></figure>
+        <!-- 繰り返し（ループ用） -->
+        <figure aria-hidden="true"><img src="images/nail-01.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-04.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-06.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-08.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-09.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-10.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-11.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-14.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-15.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/nail-16.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/foot-01.webp" alt="" loading="lazy"></figure>
+        <figure aria-hidden="true"><img src="images/foot-02.webp" alt="" loading="lazy"></figure>
+      </div>
+    </div>
+    <p class="gal__note">季節のデザインやお祭りネイル、推し活ネイルもご相談ください。</p>
+  </section>
+
+  <section class="sec" aria-labelledby="pt-h" style="background:#efe6dc">
+    <div class="wrap">
+      <div class="ttl rv"><span class="sc" aria-hidden="true">Our Point</span><h2 id="pt-h">My Nail Salon が選ばれる理由</h2><span class="dia" aria-hidden="true"></span></div>
+      <div class="points-wrap">
+        <div class="points-photo rv"><img src="images/nail-03.webp" alt="ヌーディーカラーのロングネイル" width="735" height="551" loading="lazy"></div>
+        <ol class="points">
+          <li class="rv"><h3>長さ出しで、理想のフォルムに</h3><p>爪の形や長さが気になる方、爪が折れてしまった方にも。自爪のような自然な仕上がりを目指します。</p></li>
+          <li class="rv"><h3>つけ放題・持ち込みデザイン</h3><p>チャームやパーツも豊富。イベント・パーティー・ブライダル・推し活にも。</p></li>
+          <li class="rv"><h3>熟練のネイリストが担当</h3><p>ワンカラーから個性派デザインまで、ご希望のイメージに合わせて仕上げます。</p></li>
+          <li class="rv"><h3>清潔感のある、落ち着く空間</h3><p>完全予約制。ドリンクサービスもご用意しています。</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="ttl rv"><span class="sc" aria-hidden="true">Price</span><h2 id="menu-h">メニュー・料金</h2><span class="dia" aria-hidden="true"></span></div>
+      <ul class="tags">
+        <li class="tagc rv"><span class="cat">NATURAL NAIL</span><h3>自爪 ワンカラー</h3><p class="yen">¥4,900</p></li>
+        <li class="tagc rv"><span class="cat">NATURAL NAIL</span><h3>自爪 グラデーション or マグネット</h3><p class="yen">¥5,500</p></li>
+        <li class="tagc rv"><span class="cat">EXTENSION</span><h3>長さ出し ワンカラー</h3><p class="yen">¥6,900</p></li>
+        <li class="tagc rv"><span class="cat">EXTENSION</span><h3>長さ出し 6〜8本フリーデザイン</h3><p class="yen">¥9,500</p></li>
+        <li class="tagc is-pick rv"><span class="badge">人気</span><span class="cat">EXTENSION</span><h3>長さ出し シンプルデザインつけ放題</h3><p class="yen">¥9,900<small>120分</small></p></li>
+        <li class="tagc rv"><span class="cat">EXTENSION</span><h3>長さ出し フリーデザイン</h3><p class="yen">¥11,000<small>150分</small></p></li>
+        <li class="tagc rv"><span class="cat">SCULPTURE</span><h3>ジェルスカルプ長さ出し シンプルデザインつけ放題</h3><p class="yen">¥12,500</p></li>
+        <li class="tagc rv"><span class="cat">HAND &amp; FOOT</span><h3>ハンド＆フット同時予約</h3><p class="yen">¥900<small>OFF</small></p></li>
+      </ul>
+      <p class="menu-note">※料金はホットペッパービューティー掲載のクーポン価格（2026年12月時点）です。お支払いは現金のみ。お爪の長さが規定内なら付け替え時のオフ無料。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="access" aria-labelledby="ac-h">
+    <div class="wrap">
+      <div class="ttl rv"><span class="sc" aria-hidden="true">Access</span><h2 id="ac-h">新栄町駅から徒歩3分</h2><span class="dia" aria-hidden="true"></span></div>
+      <div class="access-grid">
+        <div class="rv">
+          <ol class="route" aria-label="駅からの道順">
+            <li>新栄町駅の1番出口を出て、まっすぐ信号を渡ります。</li>
+            <li>右に曲がって、20メートルほど進みます。</li>
+            <li>ガラス張りの美容室（ノア美容室さん）が入っているビルへ。</li>
+            <li>階段で2階へ上がり、奥まで進むとサロンです。</li>
+          </ol>
+          <div class="mapbox" role="img" aria-label="地図（準備中）"><div><i></i>Googleマップ（準備中）</div></div>
+        </div>
+        <table class="info rv">
+          <tr><th scope="row">店名</th><td>My Nail Salon（マイネイルサロン）</td></tr>
+          <tr><th scope="row">住所</th><td>愛知県名古屋市東区東桜2-17-15 ハイツ東桜2B</td></tr>
+          <tr><th scope="row">電話</th><td>090-2646-8386</td></tr>
+          <tr><th scope="row">営業時間</th><td>10:00〜23:00</td></tr>
+          <tr><th scope="row">定休日</th><td>なし</td></tr>
+          <tr><th scope="row">ご予約</th><td>完全予約制（当日受付OK）</td></tr>
+          <tr><th scope="row">お支払い</th><td>現金のみ</td></tr>
+          <tr><th scope="row">駐車場</th><td>なし（店舗向かいに有料駐車場あり）</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="fn-h">
+    <p class="sc rv" aria-hidden="true">See you tonight</p>
+    <h2 id="fn-h" class="rv">今日の帰りに、寄り道ネイル。</h2>
+    <p class="rv">当日空きがあればご案内できます。お気軽にご予約ください。</p>
+    <div class="btns rv">
+      <a class="btn btn--gold" href="#"><i aria-hidden="true"></i>空きを見て予約する</a>
+      <a class="btn btn--ghost" href="#">Instagramを見る</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="images/logo-white.webp" alt="" width="955" height="569">
+  <p>愛知県名古屋市東区東桜2-17-15 ハイツ東桜2B</p>
+  <p>&copy; My Nail Salon</p>
+  <p class="demo">このページは商談用のデモです</p>
+</footer>
+
+<nav class="mbar" aria-label="予約と問い合わせ">
+  <a href="#">空きを見て予約</a>
+  <a href="#">電話する</a>
+</nav>
+
+<script>
+(function(){
+  var hdr=document.getElementById('hdr');
+  var f=function(){hdr.classList.toggle('is-solid',scrollY>80)};addEventListener('scroll',f,{passive:true});f();
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{threshold:.15}):null;
+  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('is-in')});
+})();
+</script>
+</body>
+</html>
