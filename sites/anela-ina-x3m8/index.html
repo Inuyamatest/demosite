@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>aneLa（アネラ）｜伊那市の痩身・肌管理エステサロン</title>
+<meta name="description" content="長野県伊那市荒井の完全個室プライベートサロン aneLa（アネラ）。痩身・フェイシャル・ブライダルエステ。駐車場3台、伊那市駅から車で5分。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Shippori+Mincho+B1:wght@500;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --linen:#f3ece4;--stone:#e2d7ca;--stone-d:#c9b9a6;--brown:#4a2a22;--brown-2:#6d4a3e;
+  --rose:#c4688a;--rose-l:#efd5de;--dusk:#323a52;--amber:#e9a55b;
+  --mincho:"Shippori Mincho B1",serif;--latin:"Marcellus",serif;--sans:"Zen Maru Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--brown);background:var(--linen);line-height:1.9;font-size:15px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+ul,ol{list-style:none}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;transition:background .4s,box-shadow .4s}
+.hdr.is-solid{background:rgba(243,236,228,.94);box-shadow:0 1px 0 rgba(74,42,34,.08);backdrop-filter:blur(6px)}
+.hdr__brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:var(--latin);font-size:20px;letter-spacing:.12em}
+.hdr__brand img{width:26px}
+.hdr__nav{display:none}
+.hdr__nav a{text-decoration:none;font-size:13px;letter-spacing:.12em}
+
+/* buttons: door shape + lamp */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 28px 12px 24px;border-radius:26px 26px 3px 3px;text-decoration:none;font-weight:700;letter-spacing:.1em;font-size:14px;transition:transform .3s,box-shadow .3s,background .3s}
+.btn::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 0 rgba(233,165,91,.6);transition:box-shadow .4s}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover::before{box-shadow:0 0 0 6px rgba(233,165,91,.25),0 0 18px 4px rgba(233,165,91,.7)}
+.btn--fill{background:var(--brown);color:#fff}
+.btn--line{border:1.5px solid var(--brown);color:var(--brown);background:transparent}
+.btn--rose{background:var(--rose);color:#fff}
+.btn--small{min-height:40px;padding:6px 18px 6px 16px;font-size:12px;border-radius:20px 20px 3px 3px}
+
+/* hero: doorway */
+.hero{position:relative;padding:84px 20px 40px;text-align:center;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% -1px;height:38%;background:var(--stone);clip-path:polygon(0 30%,14% 18%,30% 26%,47% 12%,63% 22%,80% 10%,100% 24%,100% 100%,0 100%);z-index:0}
+.hero__mark{width:54px;margin:0 auto 10px;opacity:0;animation:fade 1s .2s ease-out forwards}
+.hero__word{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:0}
+.hero__half{flex:1;font-family:var(--latin);font-size:clamp(40px,12vw,150px);line-height:1;letter-spacing:.06em;color:var(--brown);opacity:0}
+.hero__half--l{text-align:right;animation:slideL 1.2s .5s cubic-bezier(.2,.7,.2,1) forwards}
+.hero__half--r{text-align:left;animation:slideR 1.2s .5s cubic-bezier(.2,.7,.2,1) forwards}
+.door{position:relative;flex:none;width:min(46vw,250px);aspect-ratio:9/15;margin:0 clamp(10px,3vw,40px);border-radius:3px;overflow:hidden;box-shadow:0 0 0 6px var(--linen),0 0 0 7px var(--stone-d),0 30px 60px -20px rgba(74,42,34,.45);clip-path:inset(50% 0 0 0);animation:open 1.4s .2s cubic-bezier(.6,0,.2,1) forwards}
+.door img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transform:scale(1.12);animation:settle 2.4s .2s ease-out forwards}
+.door::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 38%,rgba(233,165,91,.28),transparent 70%);mix-blend-mode:screen;animation:glow 5s 1.6s ease-in-out infinite alternate}
+.hero__sub{position:relative;z-index:1;font-family:var(--latin);letter-spacing:.4em;font-size:12px;color:var(--brown-2);margin-top:18px;opacity:0;animation:fade 1s 1.2s forwards}
+.hero__copy{position:relative;z-index:1;margin-top:20px}
+.hero__copy h1{font-family:var(--mincho);font-weight:700;font-size:clamp(22px,5.6vw,34px);line-height:1.6;letter-spacing:.08em;opacity:0;transform:translateY(14px);animation:rise 1s 1.3s ease-out forwards}
+.hero__copy h1 em{font-style:normal;color:var(--rose)}
+.hero__place{margin-top:10px;font-size:13px;letter-spacing:.08em;color:var(--brown-2);opacity:0;animation:fade 1s 1.5s forwards}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px;opacity:0;animation:fade 1s 1.6s forwards}
+.tags li{font-size:12px;font-weight:700;padding:4px 12px;background:#fff;border:1px solid var(--stone-d);border-radius:14px 14px 2px 2px}
+.hero__cta{display:none;gap:14px;justify-content:center;margin-top:26px;opacity:0;animation:fade 1s 1.8s forwards}
+@keyframes open{to{clip-path:inset(0 0 0 0)}}
+@keyframes settle{to{transform:scale(1)}}
+@keyframes glow{from{opacity:.5}to{opacity:1}}
+@keyframes fade{to{opacity:1}}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes slideL{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+
+/* section base */
+.sec{padding:88px 20px;position:relative}
+.wrap{max-width:1120px;margin:0 auto}
+.eyebrow{font-family:var(--latin);font-size:13px;letter-spacing:.36em;color:var(--rose);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:22px;height:14px;background:var(--stone-d);clip-path:polygon(8% 20%,62% 0,100% 38%,86% 100%,14% 86%)}
+.h2{font-family:var(--mincho);font-weight:700;font-size:clamp(24px,5.4vw,38px);line-height:1.5;letter-spacing:.06em;margin-top:12px}
+.lead{margin-top:18px;max-width:40em}
+
+/* path: flagstone journey */
+.path{background:var(--linen)}
+.steps{position:relative;margin-top:48px;display:grid;gap:46px}
+.steps::before{content:"";position:absolute;left:22px;top:10px;bottom:10px;width:2px;background:repeating-linear-gradient(var(--stone-d) 0 10px,transparent 10px 20px)}
+.step{position:relative;padding-left:62px}
+.step__no{position:absolute;left:0;top:0;width:46px;height:40px;display:grid;place-items:center;font-family:var(--latin);font-size:16px;color:#fff;background:var(--brown-2);clip-path:polygon(10% 12%,70% 0,100% 40%,88% 100%,6% 88%)}
+.step__img{overflow:hidden;clip-path:polygon(2% 6%,48% 0,97% 4%,100% 58%,95% 100%,40% 96%,0 100%,3% 50%)}
+.step__img img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.2s}
+.step:hover .step__img img{transform:scale(1.04)}
+.step h3{font-family:var(--mincho);font-size:20px;margin-top:14px;letter-spacing:.06em}
+.step h3 small{display:block;font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--rose)}
+.step p{margin-top:6px;font-size:14px}
+
+/* concern selector */
+.care{background:var(--stone)}
+.care::before{content:"";position:absolute;left:0;right:0;top:-1px;height:40px;background:var(--linen);clip-path:polygon(0 0,100% 0,100% 30%,82% 70%,60% 40%,38% 80%,18% 45%,0 75%)}
+.tabs{display:flex;gap:6px;margin-top:30px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:14px;letter-spacing:.08em;padding:12px 18px;border-radius:18px 18px 2px 2px;background:rgba(255,255,255,.5);color:var(--brown-2);transition:background .3s,color .3s}
+.tab[aria-selected="true"]{background:var(--brown);color:#fff}
+.panel{margin-top:0;background:#fff;padding:26px 20px 10px;border-radius:0 4px 4px 4px;box-shadow:0 20px 40px -30px rgba(74,42,34,.5)}
+.panel[hidden]{display:none}
+.panel__head{display:grid;gap:16px;align-items:center}
+.panel__head img{width:100%;aspect-ratio:16/9;object-fit:cover;clip-path:polygon(0 4%,60% 0,100% 6%,98% 100%,30% 96%,2% 100%)}
+.panel__head p{font-size:14px}
+.menu{margin-top:14px}
+.menu li{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:18px 0;border-top:1px dashed var(--stone-d)}
+.menu h3{font-family:var(--mincho);font-size:16px;line-height:1.6;letter-spacing:.04em}
+.menu .yen{font-family:var(--latin);font-size:20px;white-space:nowrap;color:var(--brown)}
+.menu .yen small{font-family:var(--sans);font-size:11px}
+.menu p{grid-column:1/-1;font-size:13px;color:var(--brown-2)}
+.menu a{grid-column:1/-1;justify-self:start;font-size:13px;font-weight:700;color:var(--rose);text-underline-offset:4px}
+.menu .note{grid-column:1/-1;font-size:12px;color:var(--brown-2)}
+
+/* message: dusk band */
+.msg{background:var(--dusk);color:#f6efe6;overflow:hidden}
+.msg__grid{display:grid;gap:34px;align-items:center}
+.msg__photo{position:relative}
+.msg__photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.msg__photo::after{content:"";position:absolute;right:-10px;bottom:-10px;width:40%;height:40%;border-right:1px solid var(--amber);border-bottom:1px solid var(--amber)}
+.msg .eyebrow{color:var(--amber)}
+.msg .h2{color:#fff}
+.msg p{margin-top:18px;color:#e6ddd2}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.facts li{font-size:13px;padding:6px 14px;border:1px solid rgba(233,165,91,.6);border-radius:16px 16px 2px 2px;color:#f6efe6}
+
+/* access */
+.access__grid{display:grid;gap:30px;margin-top:34px}
+.info{display:grid;gap:0}
+.info div{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px dashed var(--stone-d);font-size:14px}
+.info dt{font-weight:700;color:var(--brown-2)}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:2px 14px}
+.hours .off{color:var(--rose);font-weight:700}
+.mapbox{aspect-ratio:4/3;overflow:hidden;border-radius:3px;background:var(--stone)}
+.mapbox iframe{width:100%;height:100%;border:0}
+.access__btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.access__photo{margin-top:28px}
+.access__photo img{width:100%;aspect-ratio:16/9;object-fit:cover;clip-path:polygon(0 3%,50% 0,100% 4%,100% 100%,0 100%)}
+
+footer{background:var(--brown);color:#eadfd4;text-align:center;padding:40px 20px 110px;font-size:12px}
+footer img{width:110px;margin:0 auto 14px;filter:brightness(0) invert(1) opacity(.9)}
+footer .demo{margin-top:10px;opacity:.7;font-size:11px}
+
+/* fixed bar (mobile) */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1.3fr 1fr 1fr;background:var(--linen);box-shadow:0 -6px 20px rgba(74,42,34,.12)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:58px;font-size:13px;font-weight:700;text-decoration:none;letter-spacing:.06em}
+.mbar a:first-child{background:var(--brown);color:#fff;border-radius:22px 22px 0 0}
+.mbar a:nth-child(2){color:#06a33f}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.is-in{opacity:1;transform:none}
+
+@media (min-width:860px){
+  body{font-size:16px}
+  .hdr{padding:16px 36px}
+  .hdr__nav{display:flex;gap:28px;align-items:center}
+  .hero{padding:110px 40px 70px}
+  .hero__mark{width:64px}
+  .door{width:auto;height:min(50vh,480px)}
+  .hero{padding-top:96px}
+  .hero__cta{display:flex}
+  br.sp{display:none}
+  .sec{padding:130px 40px}
+  .steps{grid-template-columns:repeat(4,1fr);gap:28px}
+  .steps::before{left:0;right:0;top:20px;bottom:auto;width:auto;height:2px;background:repeating-linear-gradient(90deg,var(--stone-d) 0 10px,transparent 10px 20px)}
+  .step{padding-left:0;padding-top:64px}
+  .step:nth-child(even){margin-top:60px}
+  .tabs{margin-top:40px}
+  .panel{padding:36px 40px 20px}
+  .panel__head{grid-template-columns:1fr 1.1fr;gap:34px}
+  .menu{columns:2;column-gap:44px}
+  .menu li{break-inside:avoid}
+  .msg__grid{grid-template-columns:1fr 1fr;gap:64px}
+  .access__grid{grid-template-columns:1fr 1fr;gap:44px}
+  .mapbox{aspect-ratio:auto;height:100%;min-height:380px}
+  .mbar{display:none}
+  footer{padding-bottom:44px}
+}
+@media (max-width:859px){
+  .hero__place .sep{display:none}
+  .tab{padding:10px 12px;font-size:13px;letter-spacing:.04em}
+  .tabs{gap:4px}
+  .hero__half{font-size:clamp(34px,11vw,60px)}
+  .tags li:nth-child(n+4){display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero__mark,.hero__half,.hero__sub,.hero__copy h1,.hero__place,.tags,.hero__cta{opacity:1;transform:none}
+  .door{clip-path:none}.door img{transform:none}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="hdr" id="hdr">
+  <a class="hdr__brand" href="#top" aria-label="aneLa トップへ"><img src="images/logo-mark.webp" alt="" width="360" height="359">aneLa</a>
+  <nav class="hdr__nav" aria-label="メインメニュー">
+    <a href="#path">はじめての方へ</a>
+    <a href="#care">メニュー</a>
+    <a href="#message">aneLaのこと</a>
+    <a href="#access">アクセス</a>
+    <a class="btn btn--fill btn--small" href="https://beauty.hotpepper.jp/kr/slnH000770627/" target="_blank" rel="noopener">予約する</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-label="aneLa のご紹介">
+    <img class="hero__mark" src="images/logo-mark.webp" alt="" width="360" height="359">
+    <div class="hero__word" aria-label="aneLa">
+      <span class="hero__half hero__half--l" aria-hidden="true">ane</span>
+      <div class="door"><img src="images/corridor.webp" alt="石畳の通路の先に夕焼けの山並みが見える、aneLa の入口" width="360" height="640"></div>
+      <span class="hero__half hero__half--r" aria-hidden="true">La</span>
+    </div>
+    <p class="hero__sub">ESTHETIC SALON</p>
+    <div class="hero__copy">
+      <h1>年齢を重ねるたびに、<br><em>自分をもっと好き</em>になる場所。</h1>
+      <p class="hero__place">長野県伊那市荒井<span class="sep">｜</span><br class="sp">痩身・フェイシャル・ブライダルエステ</p>
+      <ul class="tags" aria-label="お店の特長">
+        <li>完全個室</li>
+        <li>駐車場3台</li>
+        <li>女性専用・完全予約制</li>
+        <li>都度払いOK</li>
+      </ul>
+      <div class="hero__cta">
+        <a class="btn btn--fill" href="https://beauty.hotpepper.jp/kr/slnH000770627/" target="_blank" rel="noopener">ネットで予約する</a>
+        <a class="btn btn--line" href="https://line.me/R/ti/p/@krv0977l" target="_blank" rel="noopener">LINEで相談する</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec path" id="path" aria-labelledby="path-h">
+    <div class="wrap">
+      <p class="eyebrow rv">YOUR FIRST VISIT</p>
+      <h2 class="h2 rv" id="path-h">はじめての日も、<br>石畳の先は、<br class="sp">あなただけの時間。</h2>
+      <p class="lead rv">伊那市駅から車で5分、小黒川スマートICから車で3分。上伊那広域消防・富士塚スポーツ公園運動場の近くです。ご来店からお帰りまで、ほかのお客様と顔を合わせない完全予約制のプライベートサロンです。</p>
+      <ol class="steps">
+        <li class="step rv">
+          <span class="step__no" aria-hidden="true">01</span>
+          <div class="step__img"><img src="images/exterior-night.webp" alt="夜に灯りがともる aneLa の外観" width="680" height="510" loading="lazy"></div>
+          <h3><small>ARRIVAL</small>お車でそのまま</h3>
+          <p>駐車場は3台。山並みを望む一軒家のサロンです。</p>
+        </li>
+        <li class="step rv">
+          <span class="step__no" aria-hidden="true">02</span>
+          <div class="step__img"><img src="images/reception.webp" alt="木の壁にロゴが光る受付" width="680" height="453" loading="lazy"></div>
+          <h3><small>RECEPTION</small>受付でお悩みをゆっくり</h3>
+          <p>なりたい姿や気になるところを、丁寧にうかがいます。</p>
+        </li>
+        <li class="step rv">
+          <span class="step__no" aria-hidden="true">03</span>
+          <div class="step__img"><img src="images/waiting.webp" alt="グリーンと木のベンチがある待合" width="680" height="453" loading="lazy"></div>
+          <h3><small>LOUNGE</small>グリーンに囲まれて一息</h3>
+          <p>やわらかな灯りの中で、気持ちを切り替える時間。</p>
+        </li>
+        <li class="step rv">
+          <span class="step__no" aria-hidden="true">04</span>
+          <div class="step__img"><img src="images/room.webp" alt="間接照明の完全個室の施術ルーム" width="616" height="464" loading="lazy"></div>
+          <h3><small>PRIVATE ROOM</small>完全個室で施術</h3>
+          <p>最新の痩身機器とハンドで、一人ひとりに合わせてケアします。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec care" id="care" aria-labelledby="care-h">
+    <div class="wrap">
+      <p class="eyebrow rv">MENU</p>
+      <h2 class="h2 rv" id="care-h">気になるところから、<br class="sp">選べます。</h2>
+      <div class="tabs rv" role="tablist" aria-label="メニューの種類">
+        <button class="tab" role="tab" id="t-body" aria-controls="p-body" aria-selected="true">痩身・ボディ</button>
+        <button class="tab" role="tab" id="t-face" aria-controls="p-face" aria-selected="false" tabindex="-1">フェイシャル</button>
+        <button class="tab" role="tab" id="t-bridal" aria-controls="p-bridal" aria-selected="false" tabindex="-1">ブライダル</button>
+        <button class="tab" role="tab" id="t-relax" aria-controls="p-relax" aria-selected="false" tabindex="-1">巡りケア</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-body" aria-labelledby="t-body">
+        <div class="panel__head">
+          <img src="images/body-care.webp" alt="お腹まわりのボディケア" width="1280" height="960" loading="lazy">
+          <p>キャビテーション・ラジオ波・吸引・EMS・LED と、デトックスリンパを組み合わせ、深部から温めて巡りを整えます。全身はもちろん、気になる部位だけの集中ケアも。</p>
+        </div>
+        <ul class="menu">
+          <li><h3>全身痩身｜本格引き締めケア</h3><span class="yen">¥27,500</span><p>深部から丁寧に温め巡りを整え、より深い引き締めへ。ドライヘッド付き。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013471357&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>全身痩身｜全身引き締めケア</h3><span class="yen">¥22,000</span><p>全身を深部まで温め巡りを整え、バランスよく整ったラインへ。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013471356&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>痩身｜上半身 or 下半身 集中引き締めケア 60分</h3><span class="yen">¥16,500</span><p>深部から温め巡りを整えながら、気になる部位を集中ケア。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013471358&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>フェイシャル＋ボディ</h3><span class="yen">¥22,000<small>〜</small></span><p>お肌の悩み別フェイシャルとボディケアの組み合わせ。内容は当日ご相談のうえ選べます。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013909609&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-face" aria-labelledby="t-face" hidden>
+        <div class="panel__head">
+          <img src="images/pore-care.webp" alt="毛穴ケアの施術" width="1280" height="960" loading="lazy">
+          <p>たるみ・ほうれい線、くすみ、毛穴やニキビ。年齢とともに変わるお肌の悩みに合わせて、美容液の導入まで行います。</p>
+        </div>
+        <ul class="menu">
+          <li><h3>フェイシャル｜ハリ艶リフト</h3><span class="yen">¥16,500</span><p>たるみ・ほうれい線・ハリ不足に。深部から巡りを整え、高濃度美容液を導入します。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013483370&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>フェイシャル｜透明感・ツヤ肌小顔</h3><span class="yen">¥13,200</span><p>乾燥やむくみ・くすみに。巡りを整えながらフェイスラインをすっきりと。</p><a href="https://beauty.hotpepper.jp/kr/slnH000770627/" target="_blank" rel="noopener">予約ページへ →</a></li>
+          <li><h3>フェイシャル｜透明感・美白</h3><span class="yen">¥13,200</span><p>シミ・くすみをケアし、明るい印象のお肌へ。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013484349&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>フェイシャル｜ニキビ・毛穴改善</h3><span class="yen">¥13,200</span><p>ニキビ・毛穴・赤みを整え、健やかなお肌へ。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013620595&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>ララピール</h3><span class="yen">¥12,000</span><a href="https://beauty.hotpepper.jp/kr/slnH000770627/" target="_blank" rel="noopener">予約ページへ →</a></li>
+          <li><h3>フェイシャル｜美肌メンテナンス</h3><span class="yen">¥11,000<small>〜</small></span><p>その日のお肌に合わせたケアをご提案します。</p><span class="note">※ご来店2回目以降の方の専用メニューです</span></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-bridal" aria-labelledby="t-bridal" hidden>
+        <div class="panel__head">
+          <img src="images/decollete.webp" alt="デコルテのケア" width="1280" height="960" loading="lazy">
+          <p>挙式や前撮りに向けて。背中・二の腕・デコルテ・お顔まで、ドレスで見える部分を整える花嫁さま専用のケアです。挙式の1〜6か月前からがおすすめです。</p>
+        </div>
+        <ul class="menu">
+          <li><h3>花嫁さま1DAYプレミアムケア<br>（ソフトシェービング付き）</h3><span class="yen">¥33,000</span><p>背中・二の腕・デコルテ・フェイシャルまで。高保湿でツヤと透明感を。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013471434&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>ブライダル｜小顔×美肌ケア フェイシャル</h3><span class="yen">¥13,200</span><p>くすみや乾燥を整え、写真に残る艶肌と立体感へ。デコルテ付き。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013483337&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>ブライダル｜ドレス映え痩身</h3><span class="yen">¥13,200</span><p>キャビテーションと深部温熱で、背中・二の腕・ウエストを引き締めケア。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013483355&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+          <li><h3>ブライダル｜フェイシャル＋ボディ</h3><span class="yen">¥22,000<small>〜</small></span><p>お肌の悩み別フェイシャルとボディケアの組み合わせを、当日ご相談で。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013858806&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-relax" aria-labelledby="t-relax" hidden>
+        <div class="panel__head">
+          <img src="images/facial-foam.webp" alt="泡を使ったやさしいケア" width="1280" height="960" loading="lazy">
+          <p>年齢とともに感じる重だるさや、巡りの滞りに。深部からじんわり温めて整える、aneLa の全身ケアです。</p>
+        </div>
+        <ul class="menu">
+          <li><h3>深部温熱 巡りケア</h3><span class="yen">¥18,000</span><p>肩甲骨までゆるめ、心も身体も軽やかに。フットバス付き。</p><a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000770627&amp;menuId=MN00000013481689&amp;add=5" target="_blank" rel="noopener">このメニューで予約する →</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec msg" id="message" aria-labelledby="msg-h">
+    <div class="wrap msg__grid">
+      <div class="msg__photo rv"><img src="images/exterior-dusk.webp" alt="夕暮れの空と山並みを背にした aneLa の外観" width="1280" height="960" loading="lazy"></div>
+      <div class="rv">
+        <p class="eyebrow">ABOUT aneLa</p>
+        <h2 class="h2" id="msg-h">結果だけでなく、<br>心まで満たされる時間を。</h2>
+        <p>aneLa は、完全個室のプライベート空間で、ひとりのスタッフが最初から最後まで担当するサロンです。丁寧に、深くお話をうかがい、一人ひとりのお悩みに合わせてケアをご提案します。</p>
+        <p>エステを通して、年齢を重ねるたびに自分をもっと好きになれる美しさを。20代から60代まで、幅広い方にお越しいただいています。</p>
+        <ul class="facts">
+          <li>ベッド2台・スタッフ1名</li>
+          <li>女性専用</li>
+          <li>回数券・体験メニューあり</li>
+          <li>各種カード払いOK</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec access" id="access" aria-labelledby="access-h">
+    <div class="wrap">
+      <p class="eyebrow rv">ACCESS</p>
+      <h2 class="h2 rv" id="access-h">伊那市荒井、山並みの見えるサロン。</h2>
+      <div class="access__grid">
+        <div class="rv">
+          <dl class="info">
+            <div><dt>住所</dt><dd>〒396-0025<br>長野県伊那市荒井4754-1</dd></div>
+            <div><dt>アクセス</dt><dd>JR飯田線 伊那市駅から車で5分<br>小黒川スマートICから車で3分</dd></div>
+            <div><dt>営業時間</dt><dd><span class="hours"><span>月〜金</span><span>10:00〜21:00（最終受付19:00）</span><span>土</span><span>10:00〜18:00</span><span>日</span><span class="off">定休日</span></span></dd></div>
+            <div><dt>駐車場</dt><dd>3台</dd></div>
+            <div><dt>電話</dt><dd><a href="tel:08040055668">080-4005-5668</a></dd></div>
+          </dl>
+          <p style="font-size:13px;margin-top:14px;color:var(--brown-2)">ネット予約が埋まっていても、ご案内できる場合があります。お気軽にお電話ください。ブライダルの方は日曜日も対応できる場合があります。</p>
+          <div class="access__btns">
+            <a class="btn btn--fill" href="https://beauty.hotpepper.jp/kr/slnH000770627/" target="_blank" rel="noopener">ネットで予約する</a>
+            <a class="btn btn--line" href="https://line.me/R/ti/p/@krv0977l" target="_blank" rel="noopener">LINEで相談する</a>
+            <a class="btn btn--line" href="https://www.instagram.com/anela.ina/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <div class="mapbox rv"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3234.1328739712426!2d137.93924807579538!3d35.845745272534955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601cf100408d2d27%3A0x2e2978a02afde93!2zYW5lTGHvvIjjgqLjg43jg6nvvIk!5e0!3m2!1sja!2sjp!4v1797406210639!5m2!1sja!2sjp" title="aneLa の地図" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="images/logo.webp" alt="aneLa Esthetic Salon" width="274" height="360">
+  <p>aneLa（アネラ）｜長野県伊那市荒井4754-1</p>
+  <p class="demo">このページは商談用のデモです</p>
+</footer>
+
+<nav class="mbar" aria-label="予約・お問い合わせ">
+  <a href="https://beauty.hotpepper.jp/kr/slnH000770627/" target="_blank" rel="noopener">ネット予約</a>
+  <a href="https://line.me/R/ti/p/@krv0977l" target="_blank" rel="noopener">LINE</a>
+  <a href="tel:08040055668">電話</a>
+</nav>
+
+<script>
+(function(){
+  var hdr=document.getElementById('hdr');
+  function onScroll(){hdr.classList.toggle('is-solid',window.scrollY>40)}
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(t)});
+    t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){var n=tabs[(i+d+tabs.length)%tabs.length];sel(n);n.focus()}});
+  });
+})();
+</script>
+</body>
+</html>
