@@ -4,194 +4,180 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>スカイリラクゼーションサロン｜西梅田・北新地の脊椎調整・もみほぐし</title>
-<meta name="description" content="西梅田・北新地から徒歩5分。国家資格・歴30年以上の代表が、もみ返しの少ないソフトな脊椎調整で首肩こり・腰痛・骨盤の歪みを整えます。完全予約・貸切のプライベートサロン。">
+<title>スカイリラクゼーションサロン｜西梅田・北新地のもみほぐし・脊椎調整</title>
+<meta name="description" content="西梅田・北新地から徒歩5分。国家資格・歴30年以上の代表が、もみ返しの少ないやさしい手技で首肩こり・腰痛・身体の歪みをほぐします。完全予約・貸切のプライベートサロン。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=BIZ+UDPMincho:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=M+PLUS+1p:wght@300;400;500;700&family=Lora:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --day:#9cc9e6; --apricot:#f3a86d; --dusk:#7a5f9a; --night:#1b2340; --ink:#151a2e;
-  --towel:#5b3426; --cream:#fbf5ec; --lamp:#ffd27a; --line:rgba(21,26,46,.16);
-  --en:"Big Shoulders Display",sans-serif; --ja:"Zen Kaku Gothic New",sans-serif; --min:"BIZ UDPMincho",serif;
+  --oat:#f6efe5; --sand:#ecdfcf; --linen:#fbf8f3; --tan:#c9a07a; --cocoa:#5c3d30; --deep:#3c2a23;
+  --sage:#a8b49c; --sage-l:#e6eadf; --text:#4a3830; --soft:#76645a;
+  --hand:"Klee One",serif; --ja:"M PLUS 1p",sans-serif; --en:"Lora",serif;
+  --pebble:62% 38% 54% 46% / 52% 44% 56% 48%;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--ja);color:var(--ink);background:var(--cream);line-height:1.85;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+body{font-family:var(--ja);font-weight:400;color:var(--text);background:var(--oat);line-height:2;letter-spacing:.04em;-webkit-font-smoothing:antialiased;padding-bottom:78px;word-break:auto-phrase}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
 .skip:focus{left:8px}
-:focus-visible{outline:3px solid var(--apricot);outline-offset:3px}
+:focus-visible{outline:2px solid var(--cocoa);outline-offset:4px}
 
-/* ===== header ===== */
-.top{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,4vw,40px);color:#fff;transition:background .4s}
-.top.solid{background:rgba(27,35,64,.92);backdrop-filter:blur(6px)}
-.logo{font-family:var(--en);font-weight:900;font-size:22px;letter-spacing:.12em;text-decoration:none;line-height:1}
-.logo small{display:block;font-family:var(--ja);font-weight:500;font-size:10px;letter-spacing:.2em;margin-top:4px;opacity:.85}
-.top nav{display:none;gap:26px;font-size:13px;letter-spacing:.08em}
-.top nav a{text-decoration:none;opacity:.9}
-.top nav a:hover{opacity:1;text-decoration:underline}
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:16px clamp(18px,4vw,44px);transition:background .6s,box-shadow .6s}
+.top.solid{background:rgba(246,239,229,.92);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(92,61,48,.08)}
+.logo{text-decoration:none;color:var(--cocoa);line-height:1.1}
+.logo b{font-family:var(--en);font-style:italic;font-weight:500;font-size:22px;letter-spacing:.02em}
+.logo small{display:block;font-size:10px;letter-spacing:.24em;color:var(--soft)}
+.top nav{display:none;gap:28px;font-size:13px;color:var(--cocoa)}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline;text-underline-offset:6px}
 @media(min-width:900px){.top nav{display:flex}}
 
-/* ===== hero: sky + skyline ===== */
-.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;
-  background:linear-gradient(180deg,#5d8fc4 0%,var(--day) 26%,#f6c79a 58%,var(--apricot) 72%,#c97b6f 86%,var(--dusk) 100%)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,35,64,0) 0%,rgba(27,35,64,.9) 100%);opacity:0;animation:dusk 6s 1.2s ease-in-out forwards}
-@keyframes dusk{to{opacity:.55}}
-.sun{position:absolute;left:62%;top:52%;width:clamp(120px,16vw,220px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff3d6 0%,#ffd08a 45%,rgba(255,176,102,0) 70%);transform:translate(-50%,-50%);animation:sink 7s 1s ease-in-out forwards}
-@keyframes sink{to{top:70%;opacity:.55}}
-.hero-word{position:absolute;left:50%;top:clamp(90px,15vh,150px);transform:translateX(-50%);font-family:var(--en);font-weight:900;font-size:clamp(130px,30vw,420px);line-height:.8;letter-spacing:.04em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.42);white-space:nowrap;user-select:none}
-.city{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(170px,21vw,300px)}
-.city .bld{fill:#1b2340}
-.city .bld2{fill:#2a3157}
-.city .win{fill:#3a426c}
-.city .here{fill:var(--lamp);filter:drop-shadow(0 0 8px #ffd27a)}
-.city .here{animation:lamp 1.2s 2.6s both}
-@keyframes lamp{0%{fill:#3a426c;filter:none}60%{fill:#fff1c4}100%{fill:var(--lamp)}}
-.pin{position:absolute;font-size:12px;letter-spacing:.12em;font-weight:700;color:var(--lamp);opacity:0;animation:fade .8s 3.2s forwards;white-space:nowrap}
-.pin::after{content:"";display:block;width:1px;height:26px;background:var(--lamp);margin:4px 0 0 18px}
-@keyframes fade{to{opacity:1}}
-.hero-copy{position:relative;z-index:3;padding:0 clamp(20px,6vw,80px);max-width:1200px;margin:0 auto;height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(170px,26vw,300px)}
-.hero-copy .kind{font-size:13px;letter-spacing:.22em;font-weight:700;text-shadow:0 1px 8px rgba(27,35,64,.5)}
-.hero-copy h1{font-family:var(--min);font-weight:700;font-size:clamp(30px,5.4vw,64px);line-height:1.35;margin:10px 0 14px;text-shadow:0 2px 18px rgba(27,35,64,.55)}
-.hero-copy h1 .nm{display:block;font-family:var(--ja);font-size:clamp(14px,1.6vw,18px);font-weight:500;letter-spacing:.14em;margin-top:12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
-.tags li{font-size:12.5px;font-weight:700;padding:5px 12px;border:1px solid rgba(255,255,255,.75);background:rgba(27,35,64,.35);letter-spacing:.06em}
-.hero .rise{opacity:0;transform:translateY(18px);animation:rise .9s forwards}
-.hero .rise:nth-child(2){animation-delay:.25s}.hero .rise:nth-child(3){animation-delay:.5s}
-@keyframes rise{to{opacity:1;transform:none}}
+/* hero */
+.hero{position:relative;padding-top:74px;background:radial-gradient(120% 70% at 50% 0%,var(--linen) 0%,var(--oat) 60%,var(--sand) 100%);overflow:hidden}
+.steam{position:absolute;width:2px;height:120px;top:40%;border-radius:2px;background:linear-gradient(180deg,rgba(201,160,122,0),rgba(201,160,122,.35),rgba(201,160,122,0));animation:steam 7s ease-in-out infinite;opacity:0}
+.steam.s1{left:8%}.steam.s2{left:12%;animation-delay:-2.5s;height:90px}.steam.s3{right:9%;animation-delay:-4s}.steam.s4{right:13%;animation-delay:-1s;height:80px}
+@keyframes steam{0%{transform:translateY(30px) scaleY(.6);opacity:0}40%{opacity:1}100%{transform:translateY(-80px) scaleY(1.1);opacity:0}}
+.photo{position:relative;margin:0 auto;width:min(1180px,calc(100% - 32px));aspect-ratio:16/8;border-radius:46% 54% 40% 60% / 18% 20% 14% 16%;overflow:hidden;box-shadow:0 30px 60px -30px rgba(92,61,48,.45)}
+.photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);filter:blur(10px) saturate(.9);animation:settle 3.2s .2s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes settle{to{transform:scale(1);filter:blur(0) saturate(.95)}}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,244,230,.12),rgba(92,61,48,.08))}
+.hero-copy{position:relative;text-align:center;padding:clamp(34px,5vw,60px) 20px clamp(70px,9vw,110px)}
+.breath{position:absolute;left:50%;top:clamp(10px,3vw,30px);width:clamp(260px,34vw,440px);aspect-ratio:1;border-radius:50%;transform:translateX(-50%) scale(.86);background:radial-gradient(circle,rgba(201,160,122,.3) 0%,rgba(201,160,122,0) 68%);animation:breathe 8s ease-in-out infinite;pointer-events:none}
+@keyframes breathe{50%{transform:translateX(-50%) scale(1.08)}}
+.kind{position:relative;font-size:13px;color:var(--soft);letter-spacing:.2em}
+.hero h1{position:relative;font-family:var(--hand);font-weight:600;color:var(--cocoa);font-size:clamp(28px,4.6vw,54px);line-height:1.6;margin:10px 0 6px;letter-spacing:.08em}
+.hero h1 .ch{display:inline-block;opacity:0;transform:translateY(10px);filter:blur(4px);animation:ch 1.1s forwards}
+@keyframes ch{to{opacity:1;transform:none;filter:none}}
+.nm{position:relative;display:block;font-family:var(--en);font-style:italic;font-size:clamp(16px,1.8vw,20px);color:var(--tan);margin-bottom:22px}
+.nm span{font-family:var(--ja);font-style:normal;font-size:13px;color:var(--soft);margin-left:10px;letter-spacing:.14em}
+.tags{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{font-size:13px;padding:6px 18px;background:#fff;border-radius:var(--pebble);color:var(--cocoa);box-shadow:0 6px 16px -10px rgba(92,61,48,.4)}
+.fade{opacity:0;animation:fadein 1.4s 1.6s forwards}
+@keyframes fadein{to{opacity:1}}
 
-/* ===== elevator buttons ===== */
-.call{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:.06em;padding:10px 22px 10px 10px;border-radius:12px;background:linear-gradient(#e9ebf1,#c9cdd8);color:var(--ink);box-shadow:inset 0 1px 0 #fff,0 2px 0 #9097a8;transition:transform .15s}
-.call .dot{width:34px;height:34px;border-radius:50%;border:2px solid #8a90a3;display:grid;place-items:center;font-size:12px;background:#f4f5f8;transition:.3s}
-.call:hover .dot,.call:focus-visible .dot{border-color:var(--apricot);background:#fff4dc;box-shadow:0 0 0 4px rgba(255,210,122,.45),0 0 14px var(--lamp);color:#b05a1e}
-.call:active{transform:translateY(2px);box-shadow:inset 0 1px 0 #fff,0 0 0 #9097a8}
-.call.dark{background:linear-gradient(#2a3157,#1b2340);color:#fff;box-shadow:inset 0 1px 0 #3f4878,0 2px 0 #0d1226}
-.call.dark .dot{background:#141a33;border-color:#5a628a;color:var(--lamp)}
+/* common */
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,44px)}
+.ttl{text-align:center;margin-bottom:clamp(30px,5vw,54px)}
+.ttl i{display:block;font-family:var(--en);font-size:15px;color:var(--tan);letter-spacing:.08em}
+.ttl h2{font-family:var(--hand);font-weight:600;color:var(--cocoa);font-size:clamp(22px,3vw,32px);line-height:1.6;letter-spacing:.08em}
+.ttl h2::after{content:"";display:block;width:46px;height:8px;margin:12px auto 0;background:radial-gradient(circle,var(--tan) 2px,transparent 2.5px) 0 0/12px 8px repeat-x;opacity:.7}
 
-/* ===== sections ===== */
-section{position:relative}
-.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
-.floor{display:flex;align-items:baseline;gap:14px;margin-bottom:28px}
-.floor b{font-family:var(--en);font-weight:900;font-size:clamp(54px,8vw,96px);line-height:.8;color:var(--apricot)}
-.floor h2{font-family:var(--min);font-size:clamp(22px,3vw,32px);line-height:1.45}
-.floor h2 span{display:block;font-family:var(--en);font-size:13px;letter-spacing:.3em;color:#6c6f85;font-weight:700}
+/* about */
+.about{padding:clamp(70px,10vw,120px) 0;background:var(--sand)}
+.about-in{display:grid;gap:clamp(30px,5vw,60px);align-items:center}
+@media(min-width:880px){.about-in{grid-template-columns:.9fr 1.1fr}}
+.blob{border-radius:var(--pebble);overflow:hidden;aspect-ratio:1;box-shadow:0 30px 50px -30px rgba(92,61,48,.5);animation:morph 14s ease-in-out infinite}
+.blob img{width:100%;height:100%;object-fit:cover}
+@keyframes morph{50%{border-radius:44% 56% 40% 60% / 58% 42% 58% 42%}}
+.quote{font-family:var(--hand);font-size:clamp(20px,2.6vw,28px);color:var(--cocoa);line-height:1.8;margin-bottom:8px}
+.who{font-size:12.5px;color:var(--soft);margin-bottom:22px}
+.about p.body{font-size:15px}
+.points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;list-style:none;font-size:14px;color:var(--cocoa)}
+.points li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--sage);margin-right:8px;vertical-align:1px}
 
-/* intro */
-.intro{padding:clamp(80px,11vw,140px) 0;background:linear-gradient(180deg,var(--dusk) 0%,var(--night) 40%);color:#fff}
-.intro .floor b{color:var(--lamp)}
-.intro .floor h2 span{color:#b9bdd6}
-.intro-grid{display:grid;gap:40px}
-@media(min-width:860px){.intro-grid{grid-template-columns:1.05fr .95fr;align-items:center}}
-.quote{font-family:var(--min);font-size:clamp(22px,3vw,34px);line-height:1.6;border-left:3px solid var(--lamp);padding-left:20px;margin-bottom:26px}
-.quote small{display:block;font-family:var(--ja);font-size:13px;color:#c9cbe0;margin-top:10px;letter-spacing:.08em}
-.intro p{color:#dfe1ef}
-.window{position:relative;border:10px solid #2a3157;box-shadow:0 0 0 1px #46507e,0 30px 60px rgba(0,0,0,.4)}
-.window img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.window::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.14) 0 22%,transparent 22% 100%);pointer-events:none}
-.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#3a426c;margin-top:28px;border:1px solid #3a426c}
-.facts div{background:var(--night);padding:14px 16px}
-.facts dt{font-size:11.5px;color:#aeb2cf;letter-spacing:.1em}
-.facts dd{font-weight:700;font-size:15px}
-
-/* directory */
-.dir{padding:clamp(80px,11vw,130px) 0;background:var(--cream)}
-.board{background:#23293f;color:#fff;border-radius:6px;padding:clamp(18px,3vw,34px);box-shadow:inset 0 0 0 6px #343c5e,0 20px 40px rgba(21,26,46,.18)}
-.board-head{display:flex;justify-content:space-between;font-family:var(--en);letter-spacing:.24em;font-size:13px;color:#aeb2cf;border-bottom:1px solid #3e466c;padding-bottom:10px;margin-bottom:6px}
-.board ol{list-style:none}
-.board li{display:grid;grid-template-columns:56px 1fr;gap:6px 18px;padding:18px 0;border-bottom:1px dashed #3e466c;align-items:start}
-.board li:last-child{border-bottom:0}
-.board .lv{font-family:var(--en);font-weight:900;font-size:38px;line-height:1;color:var(--lamp)}
-.board h3{font-size:18px;letter-spacing:.04em}
-.board p{grid-column:2;font-size:14px;color:#cfd2e6}
-@media(min-width:860px){.board li{grid-template-columns:72px 260px 1fr}.board p{grid-column:auto}}
+/* worries */
+.worry{padding:clamp(70px,10vw,120px) 0;background:var(--linen)}
+.flow{list-style:none;max-width:760px;margin:0 auto;position:relative}
+.flow::before{content:"";position:absolute;left:31px;top:20px;bottom:20px;width:2px;background:repeating-linear-gradient(180deg,var(--tan) 0 4px,transparent 4px 12px);opacity:.6}
+.flow li{position:relative;display:grid;grid-template-columns:64px 1fr;gap:18px;padding:16px 0}
+.flow .o{width:64px;height:64px;border-radius:var(--pebble);background:var(--sand);display:grid;place-items:center;font-family:var(--en);font-style:italic;font-size:20px;color:var(--cocoa);position:relative;z-index:1}
+.flow h3{font-family:var(--hand);font-weight:600;font-size:19px;color:var(--cocoa);margin-top:6px}
+.flow p{font-size:14.5px;color:var(--text)}
 
 /* menu */
-.menu{padding:clamp(80px,11vw,130px) 0;background:linear-gradient(180deg,var(--cream),#f3e6d6)}
-.menu-wrap{display:grid;gap:40px}
-@media(min-width:900px){.menu-wrap{grid-template-columns:1.2fr .8fr;align-items:start}}
-.price{list-style:none;border-top:2px solid var(--ink)}
-.price li{padding:18px 0;border-bottom:1px solid var(--line)}
-.price .row{display:flex;align-items:baseline;gap:10px}
-.price .name{font-weight:700;font-size:16px}
-.price .lead{flex:1;border-bottom:1px dotted #9a8f83;transform:translateY(-4px);min-width:20px}
-.price .yen{font-family:var(--en);font-weight:700;font-size:28px;white-space:nowrap}
-.price .yen small{font-family:var(--ja);font-size:11px;font-weight:500;margin-left:2px}
-.price .note{font-size:13px;color:#5b5a66;margin-top:2px}
-.badge{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;margin-right:8px;vertical-align:2px;background:var(--apricot);color:var(--ink)}
-.badge.n{background:var(--night);color:#fff}
-.menu aside{position:sticky;top:90px}
-@media(max-width:899px){.menu aside{position:static}.menu aside img{aspect-ratio:4/3;clip-path:inset(0 0 0 0 round 90px 90px 0 0)}}
-.menu aside img{aspect-ratio:3/4;object-fit:cover;width:100%;clip-path:inset(0 0 0 0 round 120px 120px 0 0)}
-.menu aside p{font-size:13px;color:#5b5a66;margin-top:12px}
-.menu .src{font-size:12px;color:#6b6876;margin-top:16px}
+.menu{padding:clamp(70px,10vw,120px) 0;background:var(--sage-l)}
+.menu-card{max-width:860px;margin:0 auto;background:var(--linen);border-radius:48px;padding:clamp(26px,5vw,56px);box-shadow:0 30px 60px -40px rgba(92,61,48,.6)}
+.price{list-style:none}
+.price li{padding:18px 0;border-bottom:1px solid rgba(92,61,48,.12)}
+.price li:last-child{border-bottom:0}
+.price .row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price .name{font-weight:500;font-size:16px;color:var(--cocoa)}
+.price .lead{flex:1;border-bottom:1px dotted rgba(92,61,48,.35);min-width:24px;transform:translateY(-5px)}
+.price .yen{font-family:var(--en);font-size:24px;color:var(--cocoa);white-space:nowrap;margin-left:auto}
+.price .yen small{font-family:var(--ja);font-size:12px;margin-left:2px}
+.price .note{font-size:13px;color:var(--soft)}
+.badge{display:inline-block;font-size:11px;padding:0 10px;margin-right:8px;border-radius:20px;background:#7d8a70;color:#fff;vertical-align:2px}
+.badge.p{background:#a5764f}
+.src{font-size:12px;color:var(--soft);margin-top:14px}
+.center{text-align:center;margin-top:30px}
 
-/* strips */
-.strips{background:var(--night);padding:clamp(70px,9vw,110px) 0;color:#fff;overflow:hidden}
-.strips .floor b{color:var(--lamp)}.strips .floor h2 span{color:#b9bdd6}
-.strip{display:flex;gap:10px;margin:0 0 10px;width:max-content;animation:pan 60s linear infinite}
-.strip.rev{animation-direction:reverse}
-.strip img{height:clamp(150px,22vw,250px);width:auto;aspect-ratio:21/9;object-fit:cover;border:6px solid #2a3157}
-@keyframes pan{to{transform:translateX(-50%)}}
+/* gallery */
+.gallery{padding:clamp(70px,10vw,120px) 0;background:var(--oat);overflow:hidden}
+.pics{display:flex;gap:clamp(14px,3vw,30px);justify-content:center;align-items:center;flex-wrap:wrap}
+.pics figure{width:clamp(150px,22vw,270px);aspect-ratio:4/5;border-radius:var(--pebble);overflow:hidden;animation:float 9s ease-in-out infinite}
+.pics figure:nth-child(2){aspect-ratio:1;animation-delay:-3s;border-radius:48% 52% 60% 40% / 50% 58% 42% 50%}
+.pics figure:nth-child(3){animation-delay:-6s}
+.pics figure:nth-child(4){aspect-ratio:1;animation-delay:-1.5s;border-radius:56% 44% 48% 52% / 46% 52% 48% 54%}
+.pics img{width:100%;height:100%;object-fit:cover}
+@keyframes float{50%{transform:translateY(-12px)}}
 
 /* recruit */
-.recruit{padding:clamp(80px,11vw,130px) 0;background:repeating-linear-gradient(90deg,#fff 0 46px,#f6efe4 46px 48px)}
-.recruit-card{background:#fff;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--apricot);padding:clamp(22px,4vw,48px)}
-.recruit-card .lead{font-family:var(--min);font-size:clamp(20px,2.6vw,28px);line-height:1.6;margin-bottom:20px}
-.spec{display:grid;gap:0;border-top:1px solid var(--line)}
-.spec div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
-.spec dt{font-weight:700;font-size:14px}
+.recruit{padding:clamp(70px,10vw,120px) 0;background:var(--sand)}
+.rec{max-width:860px;margin:0 auto;background:var(--linen);border-radius:36px;padding:clamp(24px,5vw,52px);box-shadow:0 20px 50px -36px rgba(60,42,35,.5)}
+.rec .lead{font-family:var(--hand);font-size:clamp(19px,2.4vw,24px);color:var(--cocoa);text-align:center;line-height:1.8;margin-bottom:24px}
+.spec div{display:grid;grid-template-columns:7em 1fr;gap:12px;padding:13px 0;border-bottom:1px dashed rgba(92,61,48,.18)}
+.spec dt{font-weight:500;color:var(--cocoa);font-size:14px}
 .spec dd{font-size:14.5px}
-.spec ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
-.spec ul li::before{content:"▲ ";font-size:9px;color:var(--apricot);vertical-align:2px}
-.recruit .msg{margin:24px 0;font-size:15px}
+.rec .msg{font-size:14.5px;margin:22px 0}
 
 /* access */
-.access{padding:clamp(80px,11vw,130px) 0 clamp(60px,8vw,100px);background:linear-gradient(180deg,var(--night),#0f1430);color:#fff}
-.access .floor b{color:var(--lamp)}.access .floor h2 span{color:#b9bdd6}
-.acc{display:grid;gap:32px}
-@media(min-width:900px){.acc{grid-template-columns:1fr 1fr}}
-.acc dl div{padding:14px 0;border-bottom:1px solid #2f3760}
-.acc dt{font-size:12px;letter-spacing:.14em;color:#aeb2cf}
-.acc dd{font-size:15.5px}
-.acc dd a{color:var(--lamp)}
-.map{border:8px solid #2a3157;min-height:320px}
-.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-footer{background:#0b0f24;color:#9da2c2;text-align:center;padding:30px 20px 40px;font-size:12px}
-footer .logo{color:#fff;display:inline-block;margin-bottom:10px}
-.demo-note{margin-top:14px;font-size:11px;opacity:.75}
+.access{padding:clamp(70px,10vw,120px) 0 clamp(60px,8vw,90px);background:var(--linen)}
+.acc{display:grid;gap:30px}
+@media(min-width:900px){.acc{grid-template-columns:1fr 1fr;align-items:start}}
+.acc dl div{padding:13px 0;border-bottom:1px solid rgba(92,61,48,.12)}
+.acc dt{font-size:12px;color:#a5764f;letter-spacing:.14em}
+.acc dd{font-size:15px}
+.acc dd a{color:var(--cocoa)}
+.map{border-radius:36px;overflow:hidden;min-height:320px;background:var(--sand)}
+.map iframe{display:block;width:100%;min-height:340px;border:0}
+
+/* buttons: pebble */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 30px;border-radius:var(--pebble);background:var(--cocoa);color:#fff;text-decoration:none;font-size:15px;letter-spacing:.08em;transition:border-radius .8s,background .4s,transform .4s;box-shadow:0 12px 24px -14px rgba(60,42,35,.8)}
+.btn:hover,.btn:focus-visible{border-radius:40% 60% 46% 54% / 60% 42% 58% 40%;background:var(--deep);transform:translateY(-2px)}
+.btn::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--tan)}
+.btn.light{background:#fff;color:var(--cocoa);box-shadow:inset 0 0 0 1px rgba(92,61,48,.25)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+
+footer{background:var(--deep);color:#d8c9bb;text-align:center;padding:34px 20px 40px;font-size:12px}
+footer .logo{color:#fff;display:inline-block;margin-bottom:8px}
+footer .logo small{color:#cbb8a8}
+.demo-note{margin-top:12px;font-size:11px;opacity:.75}
 
 /* fixed bar */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:8px;background:rgba(15,20,48,.96);border-top:1px solid #2f3760}
-.bar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:52px;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;color:#fff;background:#2a3157}
-.bar a.main{background:linear-gradient(#ffd27a,#f3a86d);color:var(--ink)}
-.bar a::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.7}
-@media(min-width:900px){.bar{left:auto;right:20px;bottom:20px;width:440px;border-radius:14px;border:1px solid #2f3760}body{padding-bottom:0}}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:8px;background:rgba(251,248,243,.96);box-shadow:0 -8px 24px -16px rgba(60,42,35,.5)}
+.bar a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:26px;text-decoration:none;font-size:14px;font-weight:500;color:var(--cocoa);background:var(--sand)}
+.bar a.main{background:var(--cocoa);color:#fff}
+@media(min-width:900px){.bar{left:auto;right:22px;bottom:22px;width:420px;border-radius:34px;padding:8px}body{padding-bottom:0}}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .rv,.hero .rise,.pin{opacity:1;transform:none}
-  .hero::before{opacity:.55}
+  .rv,.fade,.hero h1 .ch{opacity:1;transform:none;filter:none}
+  .photo img{transform:none;filter:none}
+  .steam{display:none}
 }
 @media(max-width:600px){
-  .hero-word{top:84px;-webkit-text-stroke:1.5px rgba(255,255,255,.7)}
-  .hero-copy{padding-bottom:265px}
-  .city{height:250px}
-  .sun{left:72%;top:44%}
-  .facts dd{font-size:14px}
-  .spec div{grid-template-columns:1fr;gap:2px}
+  .photo{aspect-ratio:4/3.2;border-radius:40% 60% 38% 62% / 14% 16% 12% 14%}
+  .flow::before{left:25px}
+  .flow li{grid-template-columns:52px 1fr;gap:14px}
+  .flow .o{width:52px;height:52px;font-size:17px}
+  .spec div{grid-template-columns:1fr;gap:0}
+  .pics figure{width:44%}
+  .price .yen{font-size:22px}
+  .kind{font-size:12px;letter-spacing:.12em}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
 <header class="top" id="top">
-  <a class="logo" href="#">SKY<small>リラクゼーションサロン</small></a>
+  <a class="logo" href="#"><b>Sky</b><small>リラクゼーションサロン</small></a>
   <nav aria-label="ページ内">
     <a href="#about">サロンについて</a><a href="#worry">お悩み</a><a href="#menu">メニュー</a><a href="#recruit">求人</a><a href="#access">アクセス</a>
   </nav>
@@ -199,36 +185,14 @@ footer .logo{color:#fff;display:inline-block;margin-bottom:10px}
 
 <main id="main">
 <section class="hero" aria-labelledby="hero-title">
-  <div class="sun" aria-hidden="true"></div>
-  <div class="hero-word" aria-hidden="true">SKY</div>
-  <svg class="city" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <rect class="bld2" x="0" y="140" width="120" height="160"/><rect class="bld2" x="1300" y="120" width="140" height="180"/>
-    <rect class="bld2" x="880" y="60" width="90" height="240"/><rect class="bld2" x="300" y="100" width="80" height="200"/>
-    <rect class="bld" x="90" y="180" width="160" height="120"/>
-    <rect class="bld" x="240" y="130" width="110" height="170"/>
-    <rect class="bld" x="380" y="40" width="70" height="260"/><rect class="bld" x="405" y="10" width="20" height="30"/>
-    <rect class="bld" x="470" y="150" width="140" height="150"/>
-    <rect class="bld" x="640" y="110" width="180" height="190"/>
-    <rect class="bld" x="840" y="170" width="120" height="130"/>
-    <rect class="bld" x="990" y="80" width="100" height="220"/>
-    <rect class="bld" x="1110" y="150" width="150" height="150"/>
-    <rect class="bld" x="1250" y="200" width="190" height="100"/>
-    <g class="win">
-      <rect x="660" y="130" width="22" height="14"/><rect x="700" y="130" width="22" height="14"/><rect x="740" y="130" width="22" height="14"/><rect x="780" y="130" width="22" height="14"/>
-      <rect x="660" y="160" width="22" height="14"/><rect x="700" y="160" width="22" height="14"/><rect x="780" y="160" width="22" height="14"/>
-      <rect x="660" y="190" width="22" height="14"/><rect x="740" y="190" width="22" height="14"/><rect x="780" y="190" width="22" height="14"/>
-      <rect x="660" y="220" width="22" height="14"/><rect x="700" y="220" width="22" height="14"/><rect x="740" y="220" width="22" height="14"/><rect x="780" y="220" width="22" height="14"/>
-      <rect x="1005" y="100" width="18" height="12"/><rect x="1035" y="100" width="18" height="12"/><rect x="1005" y="130" width="18" height="12"/><rect x="1065" y="160" width="18" height="12"/>
-      <rect x="490" y="170" width="20" height="12"/><rect x="530" y="170" width="20" height="12"/><rect x="570" y="200" width="20" height="12"/>
-      <rect x="260" y="150" width="16" height="12"/><rect x="300" y="180" width="16" height="12"/><rect x="392" y="70" width="12" height="10"/><rect x="392" y="110" width="12" height="10"/>
-      <rect x="1130" y="170" width="20" height="12"/><rect x="1170" y="200" width="20" height="12"/>
-    </g>
-    <rect class="here" x="700" y="190" width="22" height="14"/>
-  </svg>
+  <span class="steam s1" aria-hidden="true"></span><span class="steam s2" aria-hidden="true"></span><span class="steam s3" aria-hidden="true"></span><span class="steam s4" aria-hidden="true"></span>
+  <div class="photo"><img src="images/hands-back.webp" alt="タオルの上から背中をやさしくほぐす手" width="1280" height="960" fetchpriority="high"></div>
   <div class="hero-copy">
-    <p class="kind rise">西梅田・北新地｜整体・リラクゼーション</p>
-    <h1 class="rise" id="hero-title">肩の荷は、<br>梅田の4階でおろす。<span class="nm">スカイリラクゼーションサロン</span></h1>
-    <ul class="tags rise" aria-label="サロンの特長">
+    <div class="breath" aria-hidden="true"></div>
+    <p class="kind fade">西梅田・北新地｜もみほぐし・整体リラクゼーション</p>
+    <h1 id="hero-title" data-split>からだの力が、ふっと抜ける。</h1>
+    <span class="nm fade">Sky Relaxation<span>スカイリラクゼーションサロン</span></span>
+    <ul class="tags fade" aria-label="サロンの特長">
       <li>西梅田・北新地 徒歩5分</li>
       <li>国家資格・歴30年以上</li>
       <li>完全予約・貸切</li>
@@ -236,77 +200,68 @@ footer .logo{color:#fff;display:inline-block;margin-bottom:10px}
   </div>
 </section>
 
-<section class="intro" id="about" aria-labelledby="about-title">
-  <div class="wrap intro-grid">
-    <div class="rv">
-      <div class="floor"><b>4F</b><h2 id="about-title"><span>ABOUT</span>ビルの4階、<br>貸切のひと部屋。</h2></div>
-      <p class="quote">「来た時よりも、楽になって帰ってもらう。」<small>代表（国家資格保有・歴30年以上）のポリシー</small></p>
-      <p>ボキボキしない、ソフトな「脊椎調整」で、もみ返しを抑えながら身体のバランスを本来の状態へ。完全予約・貸切なので、まわりの話し声を気にせず過ごせます。ほかのサロンでスッキリしなかった首肩こりや仕事の疲れも、ご相談ください。</p>
-      <dl class="facts">
-        <div><dt>場所</dt><dd>桜橋第一ビル 402</dd></div>
-        <div><dt>目印</dt><dd>ザ・リッツ・カールトン大阪のとなり</dd></div>
-        <div><dt>受付</dt><dd>当日予約OK</dd></div>
-        <div><dt>こんな方にも</dt><dd>メンズ・学生も歓迎</dd></div>
-      </dl>
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="ttl rv"><i>about</i><h2 id="about-title">まわりを気にせず、<br>ゆっくり休める貸切のお部屋</h2></div>
+    <div class="about-in">
+      <div class="blob rv"><img src="images/room-plant.webp" alt="観葉植物とカーテンで仕切られた施術ベッド" width="852" height="613" loading="lazy"></div>
+      <div class="rv">
+        <p class="quote">「来た時よりも、<br>楽になって帰ってもらう。」</p>
+        <p class="who">代表（国家資格保有・歴30年以上）が大切にしていること</p>
+        <p class="body">ボキボキしない、やさしい手技の「脊椎調整」。もみ返しを抑えながら、こわばった身体を本来のバランスへ整えていきます。完全予約・貸切なので、ほかのお客様の話し声も気になりません。ほかのサロンでスッキリしなかった首や肩のこり、お仕事の疲れも、どうぞご相談ください。</p>
+        <ul class="points"><li>当日予約OK</li><li>15時から営業</li><li>メンズ・学生さんも歓迎</li><li>着替えあり</li></ul>
+      </div>
     </div>
-    <figure class="window rv"><img src="images/room.webp" alt="カーテンで仕切られた施術ベッドが並ぶ店内" width="1280" height="960" loading="lazy"></figure>
   </div>
 </section>
 
-<section class="dir" id="worry" aria-labelledby="worry-title">
+<section class="worry" id="worry" aria-labelledby="worry-title">
   <div class="wrap">
-    <div class="floor rv"><b>B</b><h2 id="worry-title"><span>FLOOR GUIDE</span>お悩みの館内案内</h2></div>
-    <div class="board rv">
-      <div class="board-head"><span>DIRECTORY</span><span>SKY RELAXATION</span></div>
-      <ol>
-        <li><span class="lv">4</span><h3>首・肩・背中のコリ</h3><p>デスクワークやスマホで固まった首肩に。マッサージに脊椎調整を組み合わせて、根本から整えます。</p></li>
-        <li><span class="lv">3</span><h3>腰痛・身体の歪み</h3><p>日々の疲れの原因になりやすい歪みに、ソフトな施術でアプローチ。痛いのが苦手な方にも。</p></li>
-        <li><span class="lv">2</span><h3>骨盤・O脚／X脚</h3><p>部位を絞った30分の集中コース。脚まわりのラインが気になる方に。</p></li>
-        <li><span class="lv">1</span><h3>仕事帰りの全身疲労</h3><p>15時から営業、当日予約OK。残業のあとにも立ち寄れます。</p></li>
-      </ol>
-    </div>
+    <div class="ttl rv"><i>for you</i><h2 id="worry-title">こんな疲れ、ためていませんか</h2></div>
+    <ol class="flow">
+      <li class="rv"><span class="o" aria-hidden="true">1</span><div><h3>首・肩・背中がずっと重い</h3><p>デスクワークやスマホで固まった首肩に。もみほぐしと脊椎調整を組み合わせて、根本からゆるめます。</p></div></li>
+      <li class="rv"><span class="o" aria-hidden="true">2</span><div><h3>腰がつらい、姿勢が気になる</h3><p>日々の疲れにつながりやすい身体の歪みに、痛くないソフトな施術で。痛いのが苦手な方にも。</p></div></li>
+      <li class="rv"><span class="o" aria-hidden="true">3</span><div><h3>骨盤や脚のラインが気になる</h3><p>骨盤・O脚／X脚を30分で集中してケアするコースもあります。</p></div></li>
+      <li class="rv"><span class="o" aria-hidden="true">4</span><div><h3>仕事帰りに、ほっとしたい</h3><p>15時から営業、当日予約もOK。お仕事のあとにも立ち寄れます。</p></div></li>
+    </ol>
   </div>
 </section>
 
 <section class="menu" id="menu" aria-labelledby="menu-title">
   <div class="wrap">
-    <div class="floor rv"><b>¥</b><h2 id="menu-title"><span>MENU</span>メニュー・料金</h2></div>
-    <div class="menu-wrap">
-      <div class="rv">
-        <ul class="price">
-          <li><div class="row"><span class="name"><span class="badge n">新規</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">マッサージ＋脊椎調整（ご新規様限定）</p></li>
-          <li><div class="row"><span class="name"><span class="badge">1番人気</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,500<small>円</small></span></div><p class="note">マッサージ＋脊椎調整</p></li>
-          <li><div class="row"><span class="name">本気でお悩みの方に 90分</span><span class="lead"></span><span class="yen">5,500<small>円</small></span></div><p class="note">マッサージ＋脊椎調整＋骨盤調整</p></li>
-          <li><div class="row"><span class="name">ヘッド30分＋リラク整体60分</span><span class="lead"></span><span class="yen">6,500<small>円</small></span></div><p class="note">全身スッキリのコラボ企画</p></li>
-          <li><div class="row"><span class="name">部位集中 O脚・X脚改善 30分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">ご新規様は2,500円</p></li>
-          <li><div class="row"><span class="name"><span class="badge n">学割U24</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">来店時に学生証をご提示ください（24歳以下）</p></li>
-        </ul>
-        <p class="src">※料金はすべて税込。ホットペッパービューティー掲載のクーポンより。内容は変わることがあります。</p>
-        <div class="btns"><a class="call" href="https://beauty.hotpepper.jp/kr/slnH000420179/" target="_blank" rel="noopener"><span class="dot" aria-hidden="true">▲</span>空席を確認して予約する</a></div>
-      </div>
-      <aside class="rv"><img src="images/hands-back.webp" alt="背中をやさしく整える施術の手元" width="1280" height="960" loading="lazy"><p>もみ返しの少ない、ソフトな手技が中心です。</p></aside>
+    <div class="ttl rv"><i>menu</i><h2 id="menu-title">メニュー・料金</h2></div>
+    <div class="menu-card rv">
+      <ul class="price">
+        <li><div class="row"><span class="name"><span class="badge">はじめての方</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">もみほぐし（マッサージ）＋脊椎調整</p></li>
+        <li><div class="row"><span class="name"><span class="badge p">いちばん人気</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,500<small>円</small></span></div><p class="note">もみほぐし（マッサージ）＋脊椎調整</p></li>
+        <li><div class="row"><span class="name">じっくりコース 90分</span><span class="lead"></span><span class="yen">5,500<small>円</small></span></div><p class="note">もみほぐし＋脊椎調整＋骨盤調整。本気でお悩みの方に</p></li>
+        <li><div class="row"><span class="name">ヘッド30分＋リラク整体60分</span><span class="lead"></span><span class="yen">6,500<small>円</small></span></div><p class="note">頭から全身までスッキリ</p></li>
+        <li><div class="row"><span class="name">部位集中 O脚・X脚 30分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">はじめての方は2,500円</p></li>
+        <li><div class="row"><span class="name"><span class="badge">学割U24</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">来店時に学生証をご提示ください（24歳以下）</p></li>
+      </ul>
+      <p class="src">※料金はすべて税込。ホットペッパービューティー掲載のクーポンより。内容は変わることがあります。</p>
+      <div class="center"><a class="btn" href="https://beauty.hotpepper.jp/kr/slnH000420179/" target="_blank" rel="noopener">空いている日を見て予約する</a></div>
     </div>
   </div>
 </section>
 
-<section class="strips" aria-labelledby="gallery-title">
-  <div class="wrap"><div class="floor rv"><b>◎</b><h2 id="gallery-title"><span>GALLERY</span>窓から見える、施術のようす</h2></div></div>
-  <div class="strip" aria-hidden="true">
-    <img src="images/back.webp" alt=""><img src="images/room-plant.webp" alt=""><img src="images/legs.webp" alt=""><img src="images/foot.webp" alt="">
-    <img src="images/back.webp" alt=""><img src="images/room-plant.webp" alt=""><img src="images/legs.webp" alt=""><img src="images/foot.webp" alt="">
+<section class="gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="ttl rv"><i>gallery</i><h2 id="gallery-title">やさしい手で、ていねいに</h2></div>
+    <div class="pics rv">
+      <figure><img src="images/back.webp" alt="タオルの上から腰まわりをほぐす施術" width="1280" height="960" loading="lazy"></figure>
+      <figure><img src="images/foot.webp" alt="脚と足裏をほぐす施術" width="1280" height="960" loading="lazy"></figure>
+      <figure><img src="images/legs.webp" alt="ふくらはぎをほぐす施術" width="1280" height="960" loading="lazy"></figure>
+      <figure><img src="images/room.webp" alt="カーテンで仕切られた店内" width="1280" height="960" loading="lazy"></figure>
+    </div>
   </div>
-  <div class="strip rev" aria-hidden="true">
-    <img src="images/room.webp" alt=""><img src="images/hands-back.webp" alt=""><img src="images/foot.webp" alt=""><img src="images/room-plant.webp" alt="">
-    <img src="images/room.webp" alt=""><img src="images/hands-back.webp" alt=""><img src="images/foot.webp" alt=""><img src="images/room-plant.webp" alt="">
-  </div>
-  <p class="wrap" style="font-size:12px;color:#aeb2cf;margin-top:14px">写真：背中・脚の施術、観葉植物のある店内</p>
 </section>
 
 <section class="recruit" id="recruit" aria-labelledby="recruit-title">
   <div class="wrap">
-    <div class="floor rv"><b>+1</b><h2 id="recruit-title"><span>RECRUIT</span>セラピスト募集</h2></div>
-    <div class="recruit-card rv">
-      <p class="lead">お客様に、癒しとリラックスを。<br>未経験から、梅田で一緒に。</p>
+    <div class="ttl rv"><i>recruit</i><h2 id="recruit-title">セラピスト募集</h2></div>
+    <div class="rec rv">
+      <p class="lead">お客様に、癒しとリラックスを。<br>未経験から、一緒にはじめませんか。</p>
       <dl class="spec">
         <div><dt>職種</dt><dd>セラピスト・リラクゼーションスタッフ</dd></div>
         <div><dt>勤務地</dt><dd>大阪府大阪市北区梅田（桜橋第一ビル）</dd></div>
@@ -315,17 +270,17 @@ footer .logo{color:#fff;display:inline-block;margin-bottom:10px}
         <div><dt>勤務時間</dt><dd>10:00〜22:00の間で、週2日〜・1日4時間〜OK。シフト自由・相談可</dd></div>
         <div><dt>仕事内容</dt><dd>ボディケア・もみほぐし／アロマトリートメント／リフレクソロジー／受付・接客／店内清掃・管理</dd></div>
         <div><dt>応募資格</dt><dd>未経験者歓迎・経験者優遇・学歴資格不問。人と接することが好きな方</dd></div>
-        <div><dt>待遇</dt><dd><ul><li>研修制度あり</li><li>制服貸与</li><li>スタッフ割引あり</li><li>WワークOK</li><li>髪型・髪色自由（規定あり）</li></ul></dd></div>
+        <div><dt>待遇</dt><dd>研修制度あり／制服貸与／スタッフ割引あり／WワークOK／髪型・髪色自由（規定あり）</dd></div>
       </dl>
       <p class="msg">未経験の方でも安心してスタートできるよう、丁寧な研修を用意しています。人と話すことが好きな方、美容やリラクゼーションに興味がある方、大歓迎です。</p>
-      <a class="call dark" href="https://lin.ee/UBQap8L" target="_blank" rel="noopener"><span class="dot" aria-hidden="true">▲</span>LINEで応募・質問する</a>
+      <div class="center"><a class="btn" href="https://lin.ee/UBQap8L" target="_blank" rel="noopener">LINEで応募・質問する</a></div>
     </div>
   </div>
 </section>
 
 <section class="access" id="access" aria-labelledby="access-title">
   <div class="wrap">
-    <div class="floor rv"><b>1F</b><h2 id="access-title"><span>ACCESS</span>アクセス・営業時間</h2></div>
+    <div class="ttl rv"><i>access</i><h2 id="access-title">アクセス・営業時間</h2></div>
     <div class="acc">
       <dl class="rv">
         <div><dt>住所</dt><dd>大阪府大阪市北区梅田2-5-13 桜橋第一ビル 402</dd></div>
@@ -338,16 +293,16 @@ footer .logo{color:#fff;display:inline-block;margin-bottom:10px}
       <div class="map rv"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.297800470863!2d135.4894740757445!3d34.697667972920335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e6f4ab1e119f%3A0xcfbabe6af413d0e4!2z44K544Kr44Kk44O744Oq44Op44Kv44K844O844K344On44Oz44K144Ot44Oz!5e0!3m2!1sja!2sjp!4v1797821202235!5m2!1sja!2sjp" title="スカイリラクゼーションサロンの地図" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     </div>
     <div class="btns rv">
-      <a class="call" href="https://beauty.hotpepper.jp/kr/slnH000420179/" target="_blank" rel="noopener"><span class="dot" aria-hidden="true">▲</span>ネットで予約</a>
-      <a class="call dark" href="tel:0647967700"><span class="dot" aria-hidden="true">▲</span>電話する</a>
-      <a class="call dark" href="https://lin.ee/UBQap8L" target="_blank" rel="noopener"><span class="dot" aria-hidden="true">▲</span>LINEで相談</a>
+      <a class="btn" href="https://beauty.hotpepper.jp/kr/slnH000420179/" target="_blank" rel="noopener">ネットで予約</a>
+      <a class="btn light" href="tel:0647967700">電話する</a>
+      <a class="btn light" href="https://lin.ee/UBQap8L" target="_blank" rel="noopener">LINEで相談</a>
     </div>
   </div>
 </section>
 </main>
 
 <footer>
-  <a class="logo" href="#">SKY<small>リラクゼーションサロン</small></a>
+  <a class="logo" href="#"><b>Sky</b><small>リラクゼーションサロン</small></a>
   <p>© スカイリラクゼーションサロン</p>
   <p class="demo-note">このページは商談用のデモです</p>
 </footer>
@@ -360,12 +315,15 @@ footer .logo{color:#fff;display:inline-block;margin-bottom:10px}
 
 <script>
 (function(){
+  var h=document.querySelector('[data-split]');
+  if(h){var t=h.textContent;h.setAttribute('aria-label',t);h.textContent='';
+    Array.from(t).forEach(function(c,i){var s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.textContent=c;s.style.animationDelay=(.6+i*.09)+'s';h.appendChild(s);if(c==='、'){h.appendChild(document.createElement('br'))}});}
   var top=document.getElementById('top');
-  function onScroll(){top.classList.toggle('solid',window.scrollY>window.innerHeight*.6)}
+  function onScroll(){top.classList.toggle('solid',window.scrollY>80)}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
   var els=document.querySelectorAll('.rv');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
