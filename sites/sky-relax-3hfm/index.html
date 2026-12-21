@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>スカイリラクゼーションサロン｜西梅田・北新地の脊椎調整・もみほぐし</title>
+<meta name="description" content="西梅田・北新地から徒歩5分。国家資格・歴30年以上の代表が、もみ返しの少ないソフトな脊椎調整で首肩こり・腰痛・骨盤の歪みを整えます。完全予約・貸切のプライベートサロン。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=BIZ+UDPMincho:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --day:#9cc9e6; --apricot:#f3a86d; --dusk:#7a5f9a; --night:#1b2340; --ink:#151a2e;
+  --towel:#5b3426; --cream:#fbf5ec; --lamp:#ffd27a; --line:rgba(21,26,46,.16);
+  --en:"Big Shoulders Display",sans-serif; --ja:"Zen Kaku Gothic New",sans-serif; --min:"BIZ UDPMincho",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--ja);color:var(--ink);background:var(--cream);line-height:1.85;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--apricot);outline-offset:3px}
+
+/* ===== header ===== */
+.top{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,4vw,40px);color:#fff;transition:background .4s}
+.top.solid{background:rgba(27,35,64,.92);backdrop-filter:blur(6px)}
+.logo{font-family:var(--en);font-weight:900;font-size:22px;letter-spacing:.12em;text-decoration:none;line-height:1}
+.logo small{display:block;font-family:var(--ja);font-weight:500;font-size:10px;letter-spacing:.2em;margin-top:4px;opacity:.85}
+.top nav{display:none;gap:26px;font-size:13px;letter-spacing:.08em}
+.top nav a{text-decoration:none;opacity:.9}
+.top nav a:hover{opacity:1;text-decoration:underline}
+@media(min-width:900px){.top nav{display:flex}}
+
+/* ===== hero: sky + skyline ===== */
+.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;
+  background:linear-gradient(180deg,#5d8fc4 0%,var(--day) 26%,#f6c79a 58%,var(--apricot) 72%,#c97b6f 86%,var(--dusk) 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,35,64,0) 0%,rgba(27,35,64,.9) 100%);opacity:0;animation:dusk 6s 1.2s ease-in-out forwards}
+@keyframes dusk{to{opacity:.55}}
+.sun{position:absolute;left:62%;top:52%;width:clamp(120px,16vw,220px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff3d6 0%,#ffd08a 45%,rgba(255,176,102,0) 70%);transform:translate(-50%,-50%);animation:sink 7s 1s ease-in-out forwards}
+@keyframes sink{to{top:70%;opacity:.55}}
+.hero-word{position:absolute;left:50%;top:clamp(90px,15vh,150px);transform:translateX(-50%);font-family:var(--en);font-weight:900;font-size:clamp(130px,30vw,420px);line-height:.8;letter-spacing:.04em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.42);white-space:nowrap;user-select:none}
+.city{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(170px,21vw,300px)}
+.city .bld{fill:#1b2340}
+.city .bld2{fill:#2a3157}
+.city .win{fill:#3a426c}
+.city .here{fill:var(--lamp);filter:drop-shadow(0 0 8px #ffd27a)}
+.city .here{animation:lamp 1.2s 2.6s both}
+@keyframes lamp{0%{fill:#3a426c;filter:none}60%{fill:#fff1c4}100%{fill:var(--lamp)}}
+.pin{position:absolute;font-size:12px;letter-spacing:.12em;font-weight:700;color:var(--lamp);opacity:0;animation:fade .8s 3.2s forwards;white-space:nowrap}
+.pin::after{content:"";display:block;width:1px;height:26px;background:var(--lamp);margin:4px 0 0 18px}
+@keyframes fade{to{opacity:1}}
+.hero-copy{position:relative;z-index:3;padding:0 clamp(20px,6vw,80px);max-width:1200px;margin:0 auto;height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(170px,26vw,300px)}
+.hero-copy .kind{font-size:13px;letter-spacing:.22em;font-weight:700;text-shadow:0 1px 8px rgba(27,35,64,.5)}
+.hero-copy h1{font-family:var(--min);font-weight:700;font-size:clamp(30px,5.4vw,64px);line-height:1.35;margin:10px 0 14px;text-shadow:0 2px 18px rgba(27,35,64,.55)}
+.hero-copy h1 .nm{display:block;font-family:var(--ja);font-size:clamp(14px,1.6vw,18px);font-weight:500;letter-spacing:.14em;margin-top:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.tags li{font-size:12.5px;font-weight:700;padding:5px 12px;border:1px solid rgba(255,255,255,.75);background:rgba(27,35,64,.35);letter-spacing:.06em}
+.hero .rise{opacity:0;transform:translateY(18px);animation:rise .9s forwards}
+.hero .rise:nth-child(2){animation-delay:.25s}.hero .rise:nth-child(3){animation-delay:.5s}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* ===== elevator buttons ===== */
+.call{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:.06em;padding:10px 22px 10px 10px;border-radius:12px;background:linear-gradient(#e9ebf1,#c9cdd8);color:var(--ink);box-shadow:inset 0 1px 0 #fff,0 2px 0 #9097a8;transition:transform .15s}
+.call .dot{width:34px;height:34px;border-radius:50%;border:2px solid #8a90a3;display:grid;place-items:center;font-size:12px;background:#f4f5f8;transition:.3s}
+.call:hover .dot,.call:focus-visible .dot{border-color:var(--apricot);background:#fff4dc;box-shadow:0 0 0 4px rgba(255,210,122,.45),0 0 14px var(--lamp);color:#b05a1e}
+.call:active{transform:translateY(2px);box-shadow:inset 0 1px 0 #fff,0 0 0 #9097a8}
+.call.dark{background:linear-gradient(#2a3157,#1b2340);color:#fff;box-shadow:inset 0 1px 0 #3f4878,0 2px 0 #0d1226}
+.call.dark .dot{background:#141a33;border-color:#5a628a;color:var(--lamp)}
+
+/* ===== sections ===== */
+section{position:relative}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.floor{display:flex;align-items:baseline;gap:14px;margin-bottom:28px}
+.floor b{font-family:var(--en);font-weight:900;font-size:clamp(54px,8vw,96px);line-height:.8;color:var(--apricot)}
+.floor h2{font-family:var(--min);font-size:clamp(22px,3vw,32px);line-height:1.45}
+.floor h2 span{display:block;font-family:var(--en);font-size:13px;letter-spacing:.3em;color:#6c6f85;font-weight:700}
+
+/* intro */
+.intro{padding:clamp(80px,11vw,140px) 0;background:linear-gradient(180deg,var(--dusk) 0%,var(--night) 40%);color:#fff}
+.intro .floor b{color:var(--lamp)}
+.intro .floor h2 span{color:#b9bdd6}
+.intro-grid{display:grid;gap:40px}
+@media(min-width:860px){.intro-grid{grid-template-columns:1.05fr .95fr;align-items:center}}
+.quote{font-family:var(--min);font-size:clamp(22px,3vw,34px);line-height:1.6;border-left:3px solid var(--lamp);padding-left:20px;margin-bottom:26px}
+.quote small{display:block;font-family:var(--ja);font-size:13px;color:#c9cbe0;margin-top:10px;letter-spacing:.08em}
+.intro p{color:#dfe1ef}
+.window{position:relative;border:10px solid #2a3157;box-shadow:0 0 0 1px #46507e,0 30px 60px rgba(0,0,0,.4)}
+.window img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.window::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.14) 0 22%,transparent 22% 100%);pointer-events:none}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#3a426c;margin-top:28px;border:1px solid #3a426c}
+.facts div{background:var(--night);padding:14px 16px}
+.facts dt{font-size:11.5px;color:#aeb2cf;letter-spacing:.1em}
+.facts dd{font-weight:700;font-size:15px}
+
+/* directory */
+.dir{padding:clamp(80px,11vw,130px) 0;background:var(--cream)}
+.board{background:#23293f;color:#fff;border-radius:6px;padding:clamp(18px,3vw,34px);box-shadow:inset 0 0 0 6px #343c5e,0 20px 40px rgba(21,26,46,.18)}
+.board-head{display:flex;justify-content:space-between;font-family:var(--en);letter-spacing:.24em;font-size:13px;color:#aeb2cf;border-bottom:1px solid #3e466c;padding-bottom:10px;margin-bottom:6px}
+.board ol{list-style:none}
+.board li{display:grid;grid-template-columns:56px 1fr;gap:6px 18px;padding:18px 0;border-bottom:1px dashed #3e466c;align-items:start}
+.board li:last-child{border-bottom:0}
+.board .lv{font-family:var(--en);font-weight:900;font-size:38px;line-height:1;color:var(--lamp)}
+.board h3{font-size:18px;letter-spacing:.04em}
+.board p{grid-column:2;font-size:14px;color:#cfd2e6}
+@media(min-width:860px){.board li{grid-template-columns:72px 260px 1fr}.board p{grid-column:auto}}
+
+/* menu */
+.menu{padding:clamp(80px,11vw,130px) 0;background:linear-gradient(180deg,var(--cream),#f3e6d6)}
+.menu-wrap{display:grid;gap:40px}
+@media(min-width:900px){.menu-wrap{grid-template-columns:1.2fr .8fr;align-items:start}}
+.price{list-style:none;border-top:2px solid var(--ink)}
+.price li{padding:18px 0;border-bottom:1px solid var(--line)}
+.price .row{display:flex;align-items:baseline;gap:10px}
+.price .name{font-weight:700;font-size:16px}
+.price .lead{flex:1;border-bottom:1px dotted #9a8f83;transform:translateY(-4px);min-width:20px}
+.price .yen{font-family:var(--en);font-weight:700;font-size:28px;white-space:nowrap}
+.price .yen small{font-family:var(--ja);font-size:11px;font-weight:500;margin-left:2px}
+.price .note{font-size:13px;color:#5b5a66;margin-top:2px}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;margin-right:8px;vertical-align:2px;background:var(--apricot);color:var(--ink)}
+.badge.n{background:var(--night);color:#fff}
+.menu aside{position:sticky;top:90px}
+@media(max-width:899px){.menu aside{position:static}.menu aside img{aspect-ratio:4/3;clip-path:inset(0 0 0 0 round 90px 90px 0 0)}}
+.menu aside img{aspect-ratio:3/4;object-fit:cover;width:100%;clip-path:inset(0 0 0 0 round 120px 120px 0 0)}
+.menu aside p{font-size:13px;color:#5b5a66;margin-top:12px}
+.menu .src{font-size:12px;color:#6b6876;margin-top:16px}
+
+/* strips */
+.strips{background:var(--night);padding:clamp(70px,9vw,110px) 0;color:#fff;overflow:hidden}
+.strips .floor b{color:var(--lamp)}.strips .floor h2 span{color:#b9bdd6}
+.strip{display:flex;gap:10px;margin:0 0 10px;width:max-content;animation:pan 60s linear infinite}
+.strip.rev{animation-direction:reverse}
+.strip img{height:clamp(150px,22vw,250px);width:auto;aspect-ratio:21/9;object-fit:cover;border:6px solid #2a3157}
+@keyframes pan{to{transform:translateX(-50%)}}
+
+/* recruit */
+.recruit{padding:clamp(80px,11vw,130px) 0;background:repeating-linear-gradient(90deg,#fff 0 46px,#f6efe4 46px 48px)}
+.recruit-card{background:#fff;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--apricot);padding:clamp(22px,4vw,48px)}
+.recruit-card .lead{font-family:var(--min);font-size:clamp(20px,2.6vw,28px);line-height:1.6;margin-bottom:20px}
+.spec{display:grid;gap:0;border-top:1px solid var(--line)}
+.spec div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.spec dt{font-weight:700;font-size:14px}
+.spec dd{font-size:14.5px}
+.spec ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.spec ul li::before{content:"▲ ";font-size:9px;color:var(--apricot);vertical-align:2px}
+.recruit .msg{margin:24px 0;font-size:15px}
+
+/* access */
+.access{padding:clamp(80px,11vw,130px) 0 clamp(60px,8vw,100px);background:linear-gradient(180deg,var(--night),#0f1430);color:#fff}
+.access .floor b{color:var(--lamp)}.access .floor h2 span{color:#b9bdd6}
+.acc{display:grid;gap:32px}
+@media(min-width:900px){.acc{grid-template-columns:1fr 1fr}}
+.acc dl div{padding:14px 0;border-bottom:1px solid #2f3760}
+.acc dt{font-size:12px;letter-spacing:.14em;color:#aeb2cf}
+.acc dd{font-size:15.5px}
+.acc dd a{color:var(--lamp)}
+.map{border:8px solid #2a3157;min-height:320px}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+footer{background:#0b0f24;color:#9da2c2;text-align:center;padding:30px 20px 40px;font-size:12px}
+footer .logo{color:#fff;display:inline-block;margin-bottom:10px}
+.demo-note{margin-top:14px;font-size:11px;opacity:.75}
+
+/* fixed bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:8px;background:rgba(15,20,48,.96);border-top:1px solid #2f3760}
+.bar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:52px;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;color:#fff;background:#2a3157}
+.bar a.main{background:linear-gradient(#ffd27a,#f3a86d);color:var(--ink)}
+.bar a::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.7}
+@media(min-width:900px){.bar{left:auto;right:20px;bottom:20px;width:440px;border-radius:14px;border:1px solid #2f3760}body{padding-bottom:0}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv,.hero .rise,.pin{opacity:1;transform:none}
+  .hero::before{opacity:.55}
+}
+@media(max-width:600px){
+  .hero-word{top:84px;-webkit-text-stroke:1.5px rgba(255,255,255,.7)}
+  .hero-copy{padding-bottom:265px}
+  .city{height:250px}
+  .sun{left:72%;top:44%}
+  .facts dd{font-size:14px}
+  .spec div{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="top" id="top">
+  <a class="logo" href="#">SKY<small>リラクゼーションサロン</small></a>
+  <nav aria-label="ページ内">
+    <a href="#about">サロンについて</a><a href="#worry">お悩み</a><a href="#menu">メニュー</a><a href="#recruit">求人</a><a href="#access">アクセス</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="hero-word" aria-hidden="true">SKY</div>
+  <svg class="city" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <rect class="bld2" x="0" y="140" width="120" height="160"/><rect class="bld2" x="1300" y="120" width="140" height="180"/>
+    <rect class="bld2" x="880" y="60" width="90" height="240"/><rect class="bld2" x="300" y="100" width="80" height="200"/>
+    <rect class="bld" x="90" y="180" width="160" height="120"/>
+    <rect class="bld" x="240" y="130" width="110" height="170"/>
+    <rect class="bld" x="380" y="40" width="70" height="260"/><rect class="bld" x="405" y="10" width="20" height="30"/>
+    <rect class="bld" x="470" y="150" width="140" height="150"/>
+    <rect class="bld" x="640" y="110" width="180" height="190"/>
+    <rect class="bld" x="840" y="170" width="120" height="130"/>
+    <rect class="bld" x="990" y="80" width="100" height="220"/>
+    <rect class="bld" x="1110" y="150" width="150" height="150"/>
+    <rect class="bld" x="1250" y="200" width="190" height="100"/>
+    <g class="win">
+      <rect x="660" y="130" width="22" height="14"/><rect x="700" y="130" width="22" height="14"/><rect x="740" y="130" width="22" height="14"/><rect x="780" y="130" width="22" height="14"/>
+      <rect x="660" y="160" width="22" height="14"/><rect x="700" y="160" width="22" height="14"/><rect x="780" y="160" width="22" height="14"/>
+      <rect x="660" y="190" width="22" height="14"/><rect x="740" y="190" width="22" height="14"/><rect x="780" y="190" width="22" height="14"/>
+      <rect x="660" y="220" width="22" height="14"/><rect x="700" y="220" width="22" height="14"/><rect x="740" y="220" width="22" height="14"/><rect x="780" y="220" width="22" height="14"/>
+      <rect x="1005" y="100" width="18" height="12"/><rect x="1035" y="100" width="18" height="12"/><rect x="1005" y="130" width="18" height="12"/><rect x="1065" y="160" width="18" height="12"/>
+      <rect x="490" y="170" width="20" height="12"/><rect x="530" y="170" width="20" height="12"/><rect x="570" y="200" width="20" height="12"/>
+      <rect x="260" y="150" width="16" height="12"/><rect x="300" y="180" width="16" height="12"/><rect x="392" y="70" width="12" height="10"/><rect x="392" y="110" width="12" height="10"/>
+      <rect x="1130" y="170" width="20" height="12"/><rect x="1170" y="200" width="20" height="12"/>
+    </g>
+    <rect class="here" x="700" y="190" width="22" height="14"/>
+  </svg>
+  <div class="hero-copy">
+    <p class="kind rise">西梅田・北新地｜整体・リラクゼーション</p>
+    <h1 class="rise" id="hero-title">肩の荷は、<br>梅田の4階でおろす。<span class="nm">スカイリラクゼーションサロン</span></h1>
+    <ul class="tags rise" aria-label="サロンの特長">
+      <li>西梅田・北新地 徒歩5分</li>
+      <li>国家資格・歴30年以上</li>
+      <li>完全予約・貸切</li>
+    </ul>
+  </div>
+</section>
+
+<section class="intro" id="about" aria-labelledby="about-title">
+  <div class="wrap intro-grid">
+    <div class="rv">
+      <div class="floor"><b>4F</b><h2 id="about-title"><span>ABOUT</span>ビルの4階、<br>貸切のひと部屋。</h2></div>
+      <p class="quote">「来た時よりも、楽になって帰ってもらう。」<small>代表（国家資格保有・歴30年以上）のポリシー</small></p>
+      <p>ボキボキしない、ソフトな「脊椎調整」で、もみ返しを抑えながら身体のバランスを本来の状態へ。完全予約・貸切なので、まわりの話し声を気にせず過ごせます。ほかのサロンでスッキリしなかった首肩こりや仕事の疲れも、ご相談ください。</p>
+      <dl class="facts">
+        <div><dt>場所</dt><dd>桜橋第一ビル 402</dd></div>
+        <div><dt>目印</dt><dd>ザ・リッツ・カールトン大阪のとなり</dd></div>
+        <div><dt>受付</dt><dd>当日予約OK</dd></div>
+        <div><dt>こんな方にも</dt><dd>メンズ・学生も歓迎</dd></div>
+      </dl>
+    </div>
+    <figure class="window rv"><img src="images/room.webp" alt="カーテンで仕切られた施術ベッドが並ぶ店内" width="1280" height="960" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="dir" id="worry" aria-labelledby="worry-title">
+  <div class="wrap">
+    <div class="floor rv"><b>B</b><h2 id="worry-title"><span>FLOOR GUIDE</span>お悩みの館内案内</h2></div>
+    <div class="board rv">
+      <div class="board-head"><span>DIRECTORY</span><span>SKY RELAXATION</span></div>
+      <ol>
+        <li><span class="lv">4</span><h3>首・肩・背中のコリ</h3><p>デスクワークやスマホで固まった首肩に。マッサージに脊椎調整を組み合わせて、根本から整えます。</p></li>
+        <li><span class="lv">3</span><h3>腰痛・身体の歪み</h3><p>日々の疲れの原因になりやすい歪みに、ソフトな施術でアプローチ。痛いのが苦手な方にも。</p></li>
+        <li><span class="lv">2</span><h3>骨盤・O脚／X脚</h3><p>部位を絞った30分の集中コース。脚まわりのラインが気になる方に。</p></li>
+        <li><span class="lv">1</span><h3>仕事帰りの全身疲労</h3><p>15時から営業、当日予約OK。残業のあとにも立ち寄れます。</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <div class="floor rv"><b>¥</b><h2 id="menu-title"><span>MENU</span>メニュー・料金</h2></div>
+    <div class="menu-wrap">
+      <div class="rv">
+        <ul class="price">
+          <li><div class="row"><span class="name"><span class="badge n">新規</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">マッサージ＋脊椎調整（ご新規様限定）</p></li>
+          <li><div class="row"><span class="name"><span class="badge">1番人気</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,500<small>円</small></span></div><p class="note">マッサージ＋脊椎調整</p></li>
+          <li><div class="row"><span class="name">本気でお悩みの方に 90分</span><span class="lead"></span><span class="yen">5,500<small>円</small></span></div><p class="note">マッサージ＋脊椎調整＋骨盤調整</p></li>
+          <li><div class="row"><span class="name">ヘッド30分＋リラク整体60分</span><span class="lead"></span><span class="yen">6,500<small>円</small></span></div><p class="note">全身スッキリのコラボ企画</p></li>
+          <li><div class="row"><span class="name">部位集中 O脚・X脚改善 30分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">ご新規様は2,500円</p></li>
+          <li><div class="row"><span class="name"><span class="badge n">学割U24</span>全身疲労解消コース 60分</span><span class="lead"></span><span class="yen">3,000<small>円</small></span></div><p class="note">来店時に学生証をご提示ください（24歳以下）</p></li>
+        </ul>
+        <p class="src">※料金はすべて税込。ホットペッパービューティー掲載のクーポンより。内容は変わることがあります。</p>
+        <div class="btns"><a class="call" href="https://beauty.hotpepper.jp/kr/slnH000420179/" target="_blank" rel="noopener"><span class="dot" aria-hidden="true">▲</span>空席を確認して予約する</a></div>
+      </div>
+      <aside class="rv"><img src="images/hands-back.webp" alt="背中をやさしく整える施術の手元" width="1280" height="960" loading="lazy"><p>もみ返しの少ない、ソフトな手技が中心です。</p></aside>
+    </div>
+  </div>
+</section>
+
+<section class="strips" aria-labelledby="gallery-title">
+  <div class="wrap"><div class="floor rv"><b>◎</b><h2 id="gallery-title"><span>GALLERY</span>窓から見える、施術のようす</h2></div></div>
+  <div class="strip" aria-hidden="true">
+    <img src="images/back.webp" alt=""><img src="images/room-plant.webp" alt=""><img src="images/legs.webp" alt=""><img src="images/foot.webp" alt="">
+    <img src="images/back.webp" alt=""><img src="images/room-plant.webp" alt=""><img src="images/legs.webp" alt=""><img src="images/foot.webp" alt="">
+  </div>
+  <div class="strip rev" aria-hidden="true">
+    <img src="images/room.webp" alt=""><img src="images/hands-back.webp" alt=""><img src="images/foot.webp" alt=""><img src="images/room-plant.webp" alt="">
+    <img src="images/room.webp" alt=""><img src="images/hands-back.webp" alt=""><img src="images/foot.webp" alt=""><img src="images/room-plant.webp" alt="">
+  </div>
+  <p class="wrap" style="font-size:12px;color:#aeb2cf;margin-top:14px">写真：背中・脚の施術、観葉植物のある店内</p>
+</section>
+
+<section class="recruit" id="recruit" aria-labelledby="recruit-title">
+  <div class="wrap">
+    <div class="floor rv"><b>+1</b><h2 id="recruit-title"><span>RECRUIT</span>セラピスト募集</h2></div>
+    <div class="recruit-card rv">
+      <p class="lead">お客様に、癒しとリラックスを。<br>未経験から、梅田で一緒に。</p>
+      <dl class="spec">
+        <div><dt>職種</dt><dd>セラピスト・リラクゼーションスタッフ</dd></div>
+        <div><dt>勤務地</dt><dd>大阪府大阪市北区梅田（桜橋第一ビル）</dd></div>
+        <div><dt>雇用形態</dt><dd>アルバイト・パート／業務委託／正社員</dd></div>
+        <div><dt>給与</dt><dd>アルバイト：時給1,300円〜1,800円<br>業務委託：施術売上の40〜50％<br>指名手当あり・昇給制度あり</dd></div>
+        <div><dt>勤務時間</dt><dd>10:00〜22:00の間で、週2日〜・1日4時間〜OK。シフト自由・相談可</dd></div>
+        <div><dt>仕事内容</dt><dd>ボディケア・もみほぐし／アロマトリートメント／リフレクソロジー／受付・接客／店内清掃・管理</dd></div>
+        <div><dt>応募資格</dt><dd>未経験者歓迎・経験者優遇・学歴資格不問。人と接することが好きな方</dd></div>
+        <div><dt>待遇</dt><dd><ul><li>研修制度あり</li><li>制服貸与</li><li>スタッフ割引あり</li><li>WワークOK</li><li>髪型・髪色自由（規定あり）</li></ul></dd></div>
+      </dl>
+      <p class="msg">未経験の方でも安心してスタートできるよう、丁寧な研修を用意しています。人と話すことが好きな方、美容やリラクゼーションに興味がある方、大歓迎です。</p>
+      <a class="call dark" href="https://lin.ee/UBQap8L" target="_blank" rel="noopener"><span class="dot" aria-hidden="true">▲</span>LINEで応募・質問する</a>
+    </div>
+  </div>
+</section>
+
+<section class="access" id="access" aria-labelledby="access-title">
+  <div class="wrap">
+    <div class="floor rv"><b>1F</b><h2 id="access-title"><span>ACCESS</span>アクセス・営業時間</h2></div>
+    <div class="acc">
+      <dl class="rv">
+        <div><dt>住所</dt><dd>大阪府大阪市北区梅田2-5-13 桜橋第一ビル 402</dd></div>
+        <div><dt>最寄り駅</dt><dd>四つ橋線「西梅田駅」10番出口より徒歩約4分／JR東西線「北新地駅」徒歩5分／JR大阪駅・福島駅から徒歩約9分。ザ・リッツ・カールトン大阪のとなりです。</dd></div>
+        <div><dt>営業時間</dt><dd>15:00〜21:00</dd></div>
+        <div><dt>定休日</dt><dd>不定休（土曜・日曜・祝日も営業）</dd></div>
+        <div><dt>電話</dt><dd><a href="tel:0647967700">06-4796-7700</a></dd></div>
+        <div><dt>ご予約</dt><dd>完全予約制・当日予約OK</dd></div>
+      </dl>
+      <div class="map rv"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.297800470863!2d135.4894740757445!3d34.697667972920335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e6f4ab1e119f%3A0xcfbabe6af413d0e4!2z44K544Kr44Kk44O744Oq44Op44Kv44K844O844K344On44Oz44K144Ot44Oz!5e0!3m2!1sja!2sjp!4v1797821202235!5m2!1sja!2sjp" title="スカイリラクゼーションサロンの地図" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    </div>
+    <div class="btns rv">
+      <a class="call" href="https://beauty.hotpepper.jp/kr/slnH000420179/" target="_blank" rel="noopener"><span class="dot" aria-hidden="true">▲</span>ネットで予約</a>
+      <a class="call dark" href="tel:0647967700"><span class="dot" aria-hidden="true">▲</span>電話する</a>
+      <a class="call dark" href="https://lin.ee/UBQap8L" target="_blank" rel="noopener"><span class="dot" aria-hidden="true">▲</span>LINEで相談</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="logo" href="#">SKY<small>リラクゼーションサロン</small></a>
+  <p>© スカイリラクゼーションサロン</p>
+  <p class="demo-note">このページは商談用のデモです</p>
+</footer>
+
+<nav class="bar" aria-label="予約・お問い合わせ">
+  <a class="main" href="https://beauty.hotpepper.jp/kr/slnH000420179/" target="_blank" rel="noopener">ネット予約</a>
+  <a href="tel:0647967700">電話</a>
+  <a href="https://lin.ee/UBQap8L" target="_blank" rel="noopener">LINE</a>
+</nav>
+
+<script>
+(function(){
+  var top=document.getElementById('top');
+  function onScroll(){top.classList.toggle('solid',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
